@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30 21:33:27 CST",
-  "latest_draw_issue": "26349",
-  "latest_draw_date": "2026-12-29",
+  "updated_at": "2026-12-30 21:55:00 CST",
+  "latest_draw_issue": "26350",
+  "latest_draw_date": "2026-12-30",
   "latest_draw_digits": [
-    3,
-    3,
-    5
+    5,
+    7,
+    4
   ],
-  "next_issue": "26350",
-  "next_date": "2026-12-30",
-  "history_count": 7824,
+  "next_issue": "26351",
+  "next_date": "2026-12-31",
+  "history_count": 7825,
   "settled_backtest_count": 100,
   "random_baseline_pct": 10.0,
   "model_stats": [
@@ -24,23 +24,13 @@
       "exact_3": 0
     },
     {
-      "model": "lstm",
-      "label": "LSTM",
-      "color": "#6366f1",
-      "issues": 100,
-      "avg_pos_hit": 0.36,
-      "hit_rate_pct": 12.0,
-      "avg_pos_hit_30": 0.333,
-      "exact_3": 0
-    },
-    {
       "model": "gap",
       "label": "遗漏回归",
       "color": "#84cc16",
       "issues": 100,
-      "avg_pos_hit": 0.33,
-      "hit_rate_pct": 11.0,
-      "avg_pos_hit_30": 0.5,
+      "avg_pos_hit": 0.34,
+      "hit_rate_pct": 11.33,
+      "avg_pos_hit_30": 0.533,
       "exact_3": 0
     },
     {
@@ -50,7 +40,27 @@
       "issues": 100,
       "avg_pos_hit": 0.33,
       "hit_rate_pct": 11.0,
-      "avg_pos_hit_30": 0.3,
+      "avg_pos_hit_30": 0.333,
+      "exact_3": 0
+    },
+    {
+      "model": "xgboost",
+      "label": "XGBoost",
+      "color": "#14b8a6",
+      "issues": 100,
+      "avg_pos_hit": 0.33,
+      "hit_rate_pct": 11.0,
+      "avg_pos_hit_30": 0.4,
+      "exact_3": 0
+    },
+    {
+      "model": "lstm",
+      "label": "LSTM",
+      "color": "#6366f1",
+      "issues": 100,
+      "avg_pos_hit": 0.32,
+      "hit_rate_pct": 10.67,
+      "avg_pos_hit_30": 0.4,
       "exact_3": 0
     },
     {
@@ -58,8 +68,8 @@
       "label": "贝叶斯",
       "color": "#06b6d4",
       "issues": 100,
-      "avg_pos_hit": 0.32,
-      "hit_rate_pct": 10.67,
+      "avg_pos_hit": 0.31,
+      "hit_rate_pct": 10.33,
       "avg_pos_hit_30": 0.467,
       "exact_3": 0
     },
@@ -70,17 +80,7 @@
       "issues": 100,
       "avg_pos_hit": 0.31,
       "hit_rate_pct": 10.33,
-      "avg_pos_hit_30": 0.267,
-      "exact_3": 0
-    },
-    {
-      "model": "xgboost",
-      "label": "XGBoost",
-      "color": "#14b8a6",
-      "issues": 100,
-      "avg_pos_hit": 0.28,
-      "hit_rate_pct": 9.33,
-      "avg_pos_hit_30": 0.3,
+      "avg_pos_hit_30": 0.233,
       "exact_3": 0
     },
     {
@@ -88,19 +88,39 @@
       "label": "二阶转移",
       "color": "#ec4899",
       "issues": 100,
-      "avg_pos_hit": 0.25,
-      "hit_rate_pct": 8.33,
-      "avg_pos_hit_30": 0.4,
+      "avg_pos_hit": 0.26,
+      "hit_rate_pct": 8.67,
+      "avg_pos_hit_30": 0.433,
       "exact_3": 0
     },
     {
-      "model": "markov",
-      "label": "马尔可夫链",
-      "color": "#a855f7",
+      "model": "transformer",
+      "label": "Transformer",
+      "color": "#f43f5e",
+      "issues": 100,
+      "avg_pos_hit": 0.25,
+      "hit_rate_pct": 8.33,
+      "avg_pos_hit_30": 0.233,
+      "exact_3": 0
+    },
+    {
+      "model": "hedge",
+      "label": "动态加权",
+      "color": "#fbbf24",
+      "issues": 100,
+      "avg_pos_hit": 0.25,
+      "hit_rate_pct": 8.33,
+      "avg_pos_hit_30": 0.333,
+      "exact_3": 0
+    },
+    {
+      "model": "ensemble",
+      "label": "集成投票",
+      "color": "#eab308",
       "issues": 100,
       "avg_pos_hit": 0.24,
       "hit_rate_pct": 8.0,
-      "avg_pos_hit_30": 0.4,
+      "avg_pos_hit_30": 0.333,
       "exact_3": 0
     },
     {
@@ -114,60 +134,40 @@
       "exact_3": 0
     },
     {
-      "model": "ensemble",
-      "label": "集成投票",
-      "color": "#eab308",
+      "model": "markov",
+      "label": "马尔可夫链",
+      "color": "#a855f7",
       "issues": 100,
-      "avg_pos_hit": 0.22,
-      "hit_rate_pct": 7.33,
-      "avg_pos_hit_30": 0.2,
-      "exact_3": 0
-    },
-    {
-      "model": "transformer",
-      "label": "Transformer",
-      "color": "#f43f5e",
-      "issues": 100,
-      "avg_pos_hit": 0.19,
-      "hit_rate_pct": 6.33,
-      "avg_pos_hit_30": 0.133,
-      "exact_3": 0
-    },
-    {
-      "model": "hedge",
-      "label": "动态加权",
-      "color": "#fbbf24",
-      "issues": 100,
-      "avg_pos_hit": 0.19,
-      "hit_rate_pct": 6.33,
-      "avg_pos_hit_30": 0.3,
+      "avg_pos_hit": 0.23,
+      "hit_rate_pct": 7.67,
+      "avg_pos_hit_30": 0.4,
       "exact_3": 0
     }
   ],
   "vote_tiers": [
     {
       "tier": "≥3票",
-      "hits": 32,
-      "total": 412,
-      "rate_pct": 7.77
+      "hits": 34,
+      "total": 407,
+      "rate_pct": 8.35
     },
     {
       "tier": "2票",
-      "hits": 54,
-      "total": 482,
-      "rate_pct": 11.2
+      "hits": 58,
+      "total": 484,
+      "rate_pct": 11.98
     },
     {
       "tier": "1票",
-      "hits": 124,
-      "total": 1129,
-      "rate_pct": 10.98
+      "hits": 116,
+      "total": 1132,
+      "rate_pct": 10.25
     },
     {
       "tier": "0票",
-      "hits": 90,
+      "hits": 92,
       "total": 977,
-      "rate_pct": 9.21
+      "rate_pct": 9.42
     }
   ]
 }
