@@ -1,7 +1,7 @@
 [
   {
-    "issue": "26352",
-    "date": "2027-01-01",
+    "issue": "27002",
+    "date": "2027-01-02",
     "real": null,
     "votes": [
       {
@@ -9,25 +9,24 @@
         "label": "百位",
         "votes": [
           1,
-          0,
-          0,
           1,
-          3,
           2,
-          1,
+          2,
           0,
-          3,
-          2
+          1,
+          5,
+          0,
+          1,
+          0
         ],
         "top_digits": [
-          4,
-          8
+          6
         ],
-        "top_votes": 3,
+        "top_votes": 5,
         "zero_digits": [
-          1,
-          2,
-          7
+          4,
+          7,
+          9
         ]
       },
       {
@@ -35,49 +34,50 @@
         "label": "十位",
         "votes": [
           0,
-          2,
           1,
-          0,
           5,
+          0,
+          2,
+          2,
           1,
           0,
           1,
-          2,
           1
         ],
         "top_digits": [
-          4
+          2
         ],
         "top_votes": 5,
         "zero_digits": [
           0,
           3,
-          6
+          7
         ]
       },
       {
         "pos": 2,
         "label": "个位",
         "votes": [
-          2,
           1,
-          0,
-          0,
-          1,
-          0,
-          1,
-          2,
-          1,
-          5
-        ],
-        "top_digits": [
-          9
-        ],
-        "top_votes": 5,
-        "zero_digits": [
           2,
           3,
-          5
+          2,
+          0,
+          0,
+          1,
+          0,
+          1,
+          3
+        ],
+        "top_digits": [
+          2,
+          9
+        ],
+        "top_votes": 3,
+        "zero_digits": [
+          4,
+          5,
+          7
         ]
       }
     ],
@@ -87,9 +87,9 @@
         "label": "随机基线",
         "color": "#64748b",
         "digits": [
-          9,
-          8,
-          4
+          6,
+          4,
+          6
         ],
         "pos_hits": null,
         "hit_count": null,
@@ -100,9 +100,9 @@
         "label": "频率统计",
         "color": "#3b82f6",
         "digits": [
-          3,
-          9,
-          6
+          6,
+          6,
+          0
         ],
         "pos_hits": null,
         "hit_count": null,
@@ -113,9 +113,9 @@
         "label": "贝叶斯",
         "color": "#06b6d4",
         "digits": [
-          5,
-          1,
-          1
+          2,
+          8,
+          2
         ],
         "pos_hits": null,
         "hit_count": null,
@@ -126,9 +126,9 @@
         "label": "马尔可夫链",
         "color": "#a855f7",
         "digits": [
-          4,
-          7,
-          0
+          3,
+          5,
+          3
         ],
         "pos_hits": null,
         "hit_count": null,
@@ -139,9 +139,9 @@
         "label": "遗漏回归",
         "color": "#84cc16",
         "digits": [
-          8,
-          4,
-          0
+          3,
+          9,
+          1
         ],
         "pos_hits": null,
         "hit_count": null,
@@ -152,9 +152,9 @@
         "label": "二阶转移",
         "color": "#ec4899",
         "digits": [
+          0,
           4,
-          4,
-          7
+          9
         ],
         "pos_hits": null,
         "hit_count": null,
@@ -165,9 +165,9 @@
         "label": "逻辑加权",
         "color": "#f97316",
         "digits": [
-          6,
           2,
-          9
+          1,
+          3
         ],
         "pos_hits": null,
         "hit_count": null,
@@ -180,7 +180,7 @@
         "digits": [
           5,
           5,
-          7
+          2
         ],
         "pos_hits": null,
         "hit_count": null,
@@ -191,8 +191,8 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          9,
-          4,
+          1,
+          2,
           8
         ],
         "pos_hits": null,
@@ -204,8 +204,8 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          8,
-          1,
+          6,
+          2,
           9
         ],
         "pos_hits": null,
@@ -217,9 +217,9 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          0,
           8,
-          9
+          2,
+          1
         ],
         "pos_hits": null,
         "hit_count": null,
@@ -230,8 +230,8 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          4,
-          4,
+          6,
+          2,
           9
         ],
         "pos_hits": null,
@@ -243,13 +243,326 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          8,
-          4,
-          9
+          6,
+          2,
+          2
         ],
         "pos_hits": null,
         "hit_count": null,
         "prize": null
+      }
+    ]
+  },
+  {
+    "issue": "27001",
+    "date": "2027-01-01",
+    "real": [
+      0,
+      4,
+      2
+    ],
+    "votes": [
+      {
+        "pos": 0,
+        "label": "百位",
+        "votes": [
+          0,
+          2,
+          0,
+          1,
+          1,
+          1,
+          3,
+          0,
+          3,
+          2
+        ],
+        "top_digits": [
+          6,
+          8
+        ],
+        "top_votes": 3,
+        "zero_digits": [
+          0,
+          2,
+          7
+        ]
+      },
+      {
+        "pos": 1,
+        "label": "十位",
+        "votes": [
+          0,
+          1,
+          1,
+          0,
+          2,
+          5,
+          0,
+          1,
+          2,
+          1
+        ],
+        "top_digits": [
+          5
+        ],
+        "top_votes": 5,
+        "zero_digits": [
+          0,
+          3,
+          6
+        ]
+      },
+      {
+        "pos": 2,
+        "label": "个位",
+        "votes": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          7,
+          0,
+          4
+        ],
+        "top_digits": [
+          7
+        ],
+        "top_votes": 7,
+        "zero_digits": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          8
+        ]
+      }
+    ],
+    "models": [
+      {
+        "model": "random",
+        "label": "随机基线",
+        "color": "#64748b",
+        "digits": [
+          8,
+          4,
+          7
+        ],
+        "pos_hits": [
+          0,
+          1,
+          0
+        ],
+        "hit_count": 1,
+        "prize": 0
+      },
+      {
+        "model": "frequency",
+        "label": "频率统计",
+        "color": "#3b82f6",
+        "digits": [
+          3,
+          8,
+          9
+        ],
+        "pos_hits": [
+          0,
+          0,
+          0
+        ],
+        "hit_count": 0,
+        "prize": 0
+      },
+      {
+        "model": "bayesian",
+        "label": "贝叶斯",
+        "color": "#06b6d4",
+        "digits": [
+          9,
+          9,
+          7
+        ],
+        "pos_hits": [
+          0,
+          0,
+          0
+        ],
+        "hit_count": 0,
+        "prize": 0
+      },
+      {
+        "model": "markov",
+        "label": "马尔可夫链",
+        "color": "#a855f7",
+        "digits": [
+          1,
+          2,
+          7
+        ],
+        "pos_hits": [
+          0,
+          0,
+          0
+        ],
+        "hit_count": 0,
+        "prize": 0
+      },
+      {
+        "model": "gap",
+        "label": "遗漏回归",
+        "color": "#84cc16",
+        "digits": [
+          6,
+          5,
+          7
+        ],
+        "pos_hits": [
+          0,
+          0,
+          0
+        ],
+        "hit_count": 0,
+        "prize": 0
+      },
+      {
+        "model": "markov2",
+        "label": "二阶转移",
+        "color": "#ec4899",
+        "digits": [
+          6,
+          7,
+          3
+        ],
+        "pos_hits": [
+          0,
+          0,
+          0
+        ],
+        "hit_count": 0,
+        "prize": 0
+      },
+      {
+        "model": "logreg",
+        "label": "逻辑加权",
+        "color": "#f97316",
+        "digits": [
+          8,
+          5,
+          0
+        ],
+        "pos_hits": [
+          0,
+          0,
+          0
+        ],
+        "hit_count": 0,
+        "prize": 0
+      },
+      {
+        "model": "genetic",
+        "label": "遗传算法",
+        "color": "#10b981",
+        "digits": [
+          5,
+          5,
+          7
+        ],
+        "pos_hits": [
+          0,
+          0,
+          0
+        ],
+        "hit_count": 0,
+        "prize": 0
+      },
+      {
+        "model": "xgboost",
+        "label": "XGBoost",
+        "color": "#14b8a6",
+        "digits": [
+          9,
+          4,
+          9
+        ],
+        "pos_hits": [
+          0,
+          1,
+          0
+        ],
+        "hit_count": 1,
+        "prize": 0
+      },
+      {
+        "model": "lstm",
+        "label": "LSTM",
+        "color": "#6366f1",
+        "digits": [
+          1,
+          1,
+          9
+        ],
+        "pos_hits": [
+          0,
+          0,
+          0
+        ],
+        "hit_count": 0,
+        "prize": 0
+      },
+      {
+        "model": "transformer",
+        "label": "Transformer",
+        "color": "#f43f5e",
+        "digits": [
+          4,
+          8,
+          9
+        ],
+        "pos_hits": [
+          0,
+          0,
+          0
+        ],
+        "hit_count": 0,
+        "prize": 0
+      },
+      {
+        "model": "ensemble",
+        "label": "集成投票",
+        "color": "#eab308",
+        "digits": [
+          8,
+          5,
+          7
+        ],
+        "pos_hits": [
+          0,
+          0,
+          0
+        ],
+        "hit_count": 0,
+        "prize": 0
+      },
+      {
+        "model": "hedge",
+        "label": "动态加权",
+        "color": "#fbbf24",
+        "digits": [
+          6,
+          5,
+          7
+        ],
+        "pos_hits": [
+          0,
+          0,
+          0
+        ],
+        "hit_count": 0,
+        "prize": 0
       }
     ]
   },
@@ -268,25 +581,23 @@
         "votes": [
           1,
           1,
-          4,
-          0,
-          0,
-          4,
-          1,
           2,
           0,
-          0
+          0,
+          3,
+          1,
+          3,
+          1,
+          1
         ],
         "top_digits": [
-          2,
-          5
+          5,
+          7
         ],
-        "top_votes": 4,
+        "top_votes": 3,
         "zero_digits": [
           3,
-          4,
-          8,
-          9
+          4
         ]
       },
       {
@@ -321,12 +632,12 @@
           1,
           1,
           0,
-          1,
-          0,
-          1,
           2,
-          5,
           1,
+          1,
+          1,
+          5,
+          0,
           1
         ],
         "top_digits": [
@@ -335,7 +646,7 @@
         "top_votes": 5,
         "zero_digits": [
           2,
-          4
+          8
         ]
       }
     ],
@@ -481,9 +792,9 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          5,
+          8,
           9,
-          9
+          4
         ],
         "pos_hits": [
           0,
@@ -498,16 +809,16 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          2,
+          9,
           0,
-          8
+          3
         ],
         "pos_hits": [
           0,
           0,
-          1
+          0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -517,7 +828,7 @@
         "digits": [
           2,
           0,
-          6
+          9
         ],
         "pos_hits": [
           0,
@@ -549,7 +860,7 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          2,
+          7,
           0,
           7
         ],
@@ -576,23 +887,24 @@
         "pos": 0,
         "label": "百位",
         "votes": [
-          4,
+          2,
           0,
           1,
-          1,
-          1,
-          2,
+          0,
           1,
           2,
+          1,
+          5,
           1,
           0
         ],
         "top_digits": [
-          0
+          7
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           1,
+          3,
           9
         ]
       },
@@ -600,23 +912,23 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          1,
+          0,
           1,
           1,
           0,
-          1,
-          4,
+          2,
+          5,
           0,
-          1,
+          2,
           0,
-          4
+          2
         ],
         "top_digits": [
-          5,
-          9
+          5
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
+          0,
           3,
           6,
           8
@@ -632,9 +944,9 @@
           0,
           0,
           0,
-          1,
-          6,
           2,
+          6,
+          1,
           1
         ],
         "top_digits": [
@@ -791,15 +1103,15 @@
         "color": "#14b8a6",
         "digits": [
           8,
-          9,
+          7,
           1
         ],
         "pos_hits": [
           0,
-          0,
+          1,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -808,8 +1120,8 @@
         "color": "#6366f1",
         "digits": [
           7,
-          0,
-          8
+          4,
+          6
         ],
         "pos_hits": [
           0,
@@ -824,7 +1136,7 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          3,
+          7,
           2,
           0
         ],
@@ -841,8 +1153,8 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          0,
-          9,
+          7,
+          5,
           7
         ],
         "pos_hits": [
@@ -858,7 +1170,7 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          0,
+          7,
           5,
           7
         ],
@@ -889,17 +1201,18 @@
           1,
           0,
           0,
+          3,
           2,
           2,
-          5,
           1,
           1,
-          1
+          3
         ],
         "top_digits": [
-          6
+          4,
+          9
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           0,
           2,
@@ -936,25 +1249,25 @@
         "pos": 2,
         "label": "个位",
         "votes": [
-          5,
+          6,
           0,
+          1,
           1,
           0,
           0,
+          2,
+          2,
           1,
-          2,
-          2,
-          2,
           0
         ],
         "top_digits": [
           0
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
           1,
-          3,
           4,
+          5,
           9
         ]
       }
@@ -1101,16 +1414,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          6,
           9,
-          5
+          9,
+          3
         ],
         "pos_hits": [
           0,
           0,
-          1
+          0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -1137,7 +1450,7 @@
         "digits": [
           4,
           7,
-          8
+          0
         ],
         "pos_hits": [
           0,
@@ -1152,7 +1465,7 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          6,
+          4,
           9,
           0
         ],
@@ -1169,7 +1482,7 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          6,
+          9,
           9,
           0
         ],
@@ -1198,12 +1511,12 @@
         "votes": [
           0,
           2,
-          3,
+          2,
           0,
           6,
           1,
           0,
-          1,
+          2,
           0,
           0
         ],
@@ -1230,9 +1543,9 @@
           0,
           1,
           5,
+          1,
           2,
-          2,
-          1
+          2
         ],
         "top_digits": [
           6
@@ -1251,10 +1564,10 @@
         "votes": [
           0,
           1,
-          0,
+          1,
           2,
           0,
-          1,
+          0,
           1,
           1,
           2,
@@ -1266,8 +1579,8 @@
         "top_votes": 5,
         "zero_digits": [
           0,
-          2,
-          4
+          4,
+          5
         ]
       }
     ],
@@ -1414,15 +1727,15 @@
         "color": "#14b8a6",
         "digits": [
           4,
-          7,
+          9,
           9
         ],
         "pos_hits": [
           0,
-          0,
+          1,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -1430,7 +1743,7 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          2,
+          7,
           9,
           8
         ],
@@ -1449,7 +1762,7 @@
         "digits": [
           7,
           6,
-          5
+          2
         ],
         "pos_hits": [
           0,
@@ -1511,8 +1824,8 @@
           0,
           2,
           1,
-          2,
           1,
+          2,
           0,
           0,
           5,
@@ -1534,14 +1847,14 @@
         "label": "十位",
         "votes": [
           1,
-          2,
           1,
+          2,
           0,
           0,
           5,
           0,
-          2,
           1,
+          2,
           1
         ],
         "top_digits": [
@@ -1559,20 +1872,21 @@
         "label": "个位",
         "votes": [
           0,
-          2,
+          3,
           1,
           0,
           0,
-          1,
+          2,
           1,
           2,
-          5,
+          3,
           1
         ],
         "top_digits": [
+          1,
           8
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           0,
           3,
@@ -1722,16 +2036,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          3,
+          4,
           2,
-          8
+          5
         ],
         "pos_hits": [
           0,
           0,
-          0
+          1
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -1740,7 +2054,7 @@
         "color": "#6366f1",
         "digits": [
           1,
-          1,
+          8,
           8
         ],
         "pos_hits": [
@@ -1757,7 +2071,7 @@
         "color": "#f43f5e",
         "digits": [
           7,
-          7,
+          2,
           8
         ],
         "pos_hits": [
@@ -1792,7 +2106,7 @@
         "digits": [
           7,
           5,
-          8
+          1
         ],
         "pos_hits": [
           1,
@@ -1818,20 +2132,21 @@
         "label": "百位",
         "votes": [
           0,
+          3,
           2,
           2,
+          3,
           2,
-          1,
-          5,
           0,
           0,
           1,
           0
         ],
         "top_digits": [
-          5
+          1,
+          4
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           0,
           6,
@@ -1843,25 +2158,25 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          1,
-          1,
+          0,
+          2,
           1,
           0,
           0,
           1,
           1,
           2,
-          0,
-          6
+          1,
+          5
         ],
         "top_digits": [
           9
         ],
-        "top_votes": 6,
+        "top_votes": 5,
         "zero_digits": [
+          0,
           3,
-          4,
-          8
+          4
         ]
       },
       {
@@ -2032,7 +2347,7 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          5,
+          4,
           2,
           9
         ],
@@ -2050,7 +2365,7 @@
         "color": "#6366f1",
         "digits": [
           3,
-          9,
+          1,
           0
         ],
         "pos_hits": [
@@ -2067,7 +2382,7 @@
         "color": "#f43f5e",
         "digits": [
           4,
-          0,
+          8,
           6
         ],
         "pos_hits": [
@@ -2083,7 +2398,7 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          5,
+          4,
           9,
           5
         ],
@@ -2100,7 +2415,7 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          5,
+          1,
           9,
           5
         ],
@@ -2132,11 +2447,11 @@
           1,
           0,
           0,
-          1,
-          1,
-          1,
           2,
-          1
+          1,
+          0,
+          1,
+          2
         ],
         "top_digits": [
           0
@@ -2144,7 +2459,8 @@
         "top_votes": 5,
         "zero_digits": [
           3,
-          4
+          4,
+          7
         ]
       },
       {
@@ -2158,13 +2474,13 @@
           1,
           0,
           0,
+          3,
           1,
-          1,
-          3
+          1
         ],
         "top_digits": [
           0,
-          9
+          7
         ],
         "top_votes": 3,
         "zero_digits": [
@@ -2178,17 +2494,17 @@
         "votes": [
           0,
           0,
-          1,
           2,
           2,
+          5,
           0,
           0,
           2,
           1,
-          5
+          1
         ],
         "top_digits": [
-          9
+          4
         ],
         "top_votes": 5,
         "zero_digits": [
@@ -2341,16 +2657,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          7,
           9,
-          9
+          7,
+          4
         ],
         "pos_hits": [
           0,
           0,
-          0
+          1
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -2358,7 +2674,7 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          8,
+          5,
           1,
           2
         ],
@@ -2377,7 +2693,7 @@
         "digits": [
           0,
           2,
-          9
+          2
         ],
         "pos_hits": [
           0,
@@ -2393,15 +2709,15 @@
         "color": "#eab308",
         "digits": [
           0,
-          9,
-          9
+          7,
+          4
         ],
         "pos_hits": [
           0,
           0,
-          0
+          1
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -2411,14 +2727,14 @@
         "digits": [
           0,
           0,
-          9
+          4
         ],
         "pos_hits": [
           0,
           1,
-          0
+          1
         ],
-        "hit_count": 1,
+        "hit_count": 2,
         "prize": 0
       }
     ]
@@ -2436,24 +2752,25 @@
         "pos": 0,
         "label": "百位",
         "votes": [
-          0,
+          1,
           0,
           2,
-          1,
-          5,
+          0,
+          3,
           2,
           1,
           1,
           0,
-          1
+          3
         ],
         "top_digits": [
-          4
+          4,
+          9
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
-          0,
           1,
+          3,
           8
         ]
       },
@@ -2649,7 +2966,7 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          4,
+          9,
           2,
           5
         ],
@@ -2683,16 +3000,16 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          3,
+          0,
           2,
           0
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -2700,7 +3017,7 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          4,
+          9,
           9,
           5
         ],
@@ -2794,12 +3111,12 @@
         "pos": 2,
         "label": "个位",
         "votes": [
-          0,
+          1,
           3,
           2,
           0,
           1,
-          1,
+          0,
           1,
           3,
           2,
@@ -2811,8 +3128,8 @@
         ],
         "top_votes": 3,
         "zero_digits": [
-          0,
           3,
+          5,
           9
         ]
       }
@@ -2961,14 +3278,14 @@
         "digits": [
           4,
           9,
-          5
+          7
         ],
         "pos_hits": [
           0,
           0,
-          0
+          1
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -2995,14 +3312,14 @@
         "digits": [
           0,
           4,
-          7
+          0
         ],
         "pos_hits": [
           0,
           0,
-          1
+          0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -3058,12 +3375,12 @@
           4,
           1,
           4,
+          2,
           1,
-          1,
           0,
           0,
           0,
-          1
+          0
         ],
         "top_digits": [
           1,
@@ -3073,7 +3390,8 @@
         "zero_digits": [
           6,
           7,
-          8
+          8,
+          9
         ]
       },
       {
@@ -3081,7 +3399,7 @@
         "label": "十位",
         "votes": [
           1,
-          2,
+          3,
           1,
           1,
           0,
@@ -3089,12 +3407,13 @@
           1,
           1,
           1,
-          4
+          3
         ],
         "top_digits": [
+          1,
           9
         ],
-        "top_votes": 4,
+        "top_votes": 3,
         "zero_digits": [
           4
         ]
@@ -3103,23 +3422,22 @@
         "pos": 2,
         "label": "个位",
         "votes": [
-          0,
-          5,
           1,
           1,
           1,
+          1,
+          1,
           0,
           0,
+          4,
           2,
-          2,
-          1
+          2
         ],
         "top_digits": [
-          1
+          7
         ],
-        "top_votes": 5,
+        "top_votes": 4,
         "zero_digits": [
-          0,
           5,
           6
         ]
@@ -3267,16 +3585,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          3,
+          4,
           9,
-          1
+          9
         ],
         "pos_hits": [
           0,
           0,
-          0
+          1
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -3284,7 +3602,7 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          9,
+          3,
           1,
           2
         ],
@@ -3303,7 +3621,7 @@
         "digits": [
           3,
           2,
-          1
+          0
         ],
         "pos_hits": [
           0,
@@ -3320,7 +3638,7 @@
         "digits": [
           3,
           9,
-          1
+          7
         ],
         "pos_hits": [
           0,
@@ -3336,8 +3654,8 @@
         "color": "#fbbf24",
         "digits": [
           1,
-          9,
-          1
+          1,
+          7
         ],
         "pos_hits": [
           0,
@@ -3363,14 +3681,14 @@
         "label": "百位",
         "votes": [
           0,
-          1,
+          0,
           1,
           5,
           2,
           0,
           0,
           1,
-          0,
+          1,
           3
         ],
         "top_digits": [
@@ -3379,9 +3697,9 @@
         "top_votes": 5,
         "zero_digits": [
           0,
+          1,
           5,
-          6,
-          8
+          6
         ]
       },
       {
@@ -3390,24 +3708,24 @@
         "votes": [
           0,
           2,
-          2,
+          3,
           0,
           1,
           1,
-          5,
           2,
+          3,
           0,
-          0
+          1
         ],
         "top_digits": [
-          6
+          2,
+          7
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           0,
           3,
-          8,
-          9
+          8
         ]
       },
       {
@@ -3415,18 +3733,18 @@
         "label": "个位",
         "votes": [
           0,
+          1,
+          0,
+          2,
+          1,
           2,
           0,
-          1,
-          1,
           5,
-          0,
-          2,
           0,
           2
         ],
         "top_digits": [
-          5
+          7
         ],
         "top_votes": 5,
         "zero_digits": [
@@ -3579,9 +3897,9 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          1,
-          6,
-          5
+          3,
+          9,
+          3
         ],
         "pos_hits": [
           0,
@@ -3613,9 +3931,9 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          3,
+          8,
           7,
-          1
+          7
         ],
         "pos_hits": [
           0,
@@ -3631,8 +3949,8 @@
         "color": "#eab308",
         "digits": [
           3,
-          6,
-          5
+          7,
+          7
         ],
         "pos_hits": [
           0,
@@ -3648,8 +3966,8 @@
         "color": "#fbbf24",
         "digits": [
           3,
-          6,
-          5
+          2,
+          7
         ],
         "pos_hits": [
           0,
@@ -3698,15 +4016,15 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          1,
+          0,
           0,
           1,
-          2,
+          1,
           0,
           1,
           2,
           5,
-          1,
+          3,
           0
         ],
         "top_digits": [
@@ -3714,6 +4032,7 @@
         ],
         "top_votes": 5,
         "zero_digits": [
+          0,
           1,
           4,
           9
@@ -3905,7 +4224,7 @@
         "color": "#6366f1",
         "digits": [
           2,
-          0,
+          8,
           5
         ],
         "pos_hits": [
@@ -3922,7 +4241,7 @@
         "color": "#f43f5e",
         "digits": [
           6,
-          3,
+          8,
           5
         ],
         "pos_hits": [
@@ -4034,14 +4353,14 @@
         "label": "个位",
         "votes": [
           0,
-          1,
+          2,
           0,
           1,
           1,
           2,
           0,
           5,
-          2,
+          1,
           1
         ],
         "top_digits": [
@@ -4216,7 +4535,7 @@
         "digits": [
           3,
           0,
-          8
+          1
         ],
         "pos_hits": [
           0,
@@ -4294,13 +4613,13 @@
         "votes": [
           0,
           0,
+          1,
+          1,
           2,
           1,
           1,
+          0,
           1,
-          0,
-          0,
-          2,
           6
         ],
         "top_digits": [
@@ -4310,7 +4629,6 @@
         "zero_digits": [
           0,
           1,
-          6,
           7
         ]
       },
@@ -4346,9 +4664,9 @@
           6,
           2,
           1,
-          3,
+          2,
           0,
-          0,
+          1,
           0,
           0,
           1,
@@ -4360,7 +4678,6 @@
         "top_votes": 6,
         "zero_digits": [
           4,
-          5,
           6,
           7,
           9
@@ -4511,7 +4828,7 @@
         "digits": [
           9,
           2,
-          3
+          5
         ],
         "pos_hits": [
           0,
@@ -4526,7 +4843,7 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          2,
+          4,
           2,
           0
         ],
@@ -4543,16 +4860,16 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          8,
+          6,
           2,
           0
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -4604,25 +4921,25 @@
         "pos": 0,
         "label": "百位",
         "votes": [
-          3,
+          5,
           0,
           1,
           0,
-          2,
           0,
-          1,
+          0,
           2,
-          3,
+          2,
+          2,
           1
         ],
         "top_digits": [
-          0,
-          8
+          0
         ],
-        "top_votes": 3,
+        "top_votes": 5,
         "zero_digits": [
           1,
           3,
+          4,
           5
         ]
       },
@@ -4630,12 +4947,12 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          1,
+          0,
           0,
           5,
           1,
           1,
-          1,
+          2,
           0,
           1,
           0,
@@ -4646,6 +4963,7 @@
         ],
         "top_votes": 5,
         "zero_digits": [
+          0,
           1,
           6,
           8
@@ -4655,23 +4973,22 @@
         "pos": 2,
         "label": "个位",
         "votes": [
+          1,
           0,
-          0,
-          3,
+          5,
           0,
           0,
           1,
-          6,
+          2,
           1,
-          1,
+          2,
           1
         ],
         "top_digits": [
-          6
+          2
         ],
-        "top_votes": 6,
+        "top_votes": 5,
         "zero_digits": [
-          0,
           1,
           3,
           4
@@ -4820,7 +5137,7 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          4,
+          6,
           9,
           2
         ],
@@ -4839,14 +5156,14 @@
         "digits": [
           0,
           9,
-          6
+          8
         ],
         "pos_hits": [
           0,
           0,
-          0
+          1
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -4854,9 +5171,9 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          4,
           0,
-          6
+          5,
+          0
         ],
         "pos_hits": [
           0,
@@ -4871,9 +5188,9 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          8,
+          0,
           2,
-          6
+          2
         ],
         "pos_hits": [
           0,
@@ -4890,7 +5207,7 @@
         "digits": [
           0,
           2,
-          6
+          2
         ],
         "pos_hits": [
           0,
@@ -4918,13 +5235,13 @@
           2,
           1,
           5,
-          2,
-          0,
           1,
           0,
           1,
+          0,
           1,
-          0
+          1,
+          1
         ],
         "top_digits": [
           2
@@ -4932,8 +5249,7 @@
         "top_votes": 5,
         "zero_digits": [
           4,
-          6,
-          9
+          6
         ]
       },
       {
@@ -4969,9 +5285,9 @@
           1,
           0,
           0,
-          0,
-          2,
           1,
+          2,
+          0,
           1,
           5,
           1,
@@ -4984,7 +5300,7 @@
         "zero_digits": [
           1,
           2,
-          3
+          5
         ]
       }
     ],
@@ -5130,7 +5446,7 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          3,
+          9,
           9,
           9
         ],
@@ -5166,7 +5482,7 @@
         "digits": [
           3,
           8,
-          5
+          3
         ],
         "pos_hits": [
           0,
@@ -5231,10 +5547,10 @@
           0,
           1,
           0,
-          2,
+          1,
           2,
           0,
-          0
+          1
         ],
         "top_digits": [
           0,
@@ -5245,8 +5561,7 @@
           1,
           3,
           5,
-          8,
-          9
+          8
         ]
       },
       {
@@ -5281,21 +5596,22 @@
         "votes": [
           2,
           0,
+          0,
+          2,
+          5,
           1,
           1,
-          6,
-          1,
-          1,
-          1,
+          2,
           0,
           0
         ],
         "top_digits": [
           4
         ],
-        "top_votes": 6,
+        "top_votes": 5,
         "zero_digits": [
           1,
+          2,
           8,
           9
         ]
@@ -5443,9 +5759,9 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          6,
           9,
-          2
+          9,
+          3
         ],
         "pos_hits": [
           0,
@@ -5479,7 +5795,7 @@
         "digits": [
           0,
           4,
-          4
+          7
         ],
         "pos_hits": [
           0,
@@ -5540,21 +5856,22 @@
         "votes": [
           2,
           0,
-          5,
-          1,
+          6,
           0,
-          3,
           0,
-          1,
+          2,
+          0,
+          2,
           0,
           1
         ],
         "top_digits": [
           2
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
           1,
+          3,
           4,
           6,
           8
@@ -5569,19 +5886,21 @@
           1,
           1,
           0,
-          4,
+          3,
+          3,
           2,
           2,
-          1,
-          1
+          0
         ],
         "top_digits": [
-          5
+          5,
+          6
         ],
-        "top_votes": 4,
+        "top_votes": 3,
         "zero_digits": [
           1,
-          4
+          4,
+          9
         ]
       },
       {
@@ -5768,16 +6087,16 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          5,
+          7,
           3,
           4
         ],
         "pos_hits": [
-          0,
+          1,
           0,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -5785,16 +6104,16 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          3,
-          9,
+          2,
+          8,
           5
         ],
         "pos_hits": [
           0,
-          0,
+          1,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -5803,7 +6122,7 @@
         "color": "#eab308",
         "digits": [
           2,
-          5,
+          6,
           7
         ],
         "pos_hits": [
@@ -5851,19 +6170,18 @@
           1,
           1,
           1,
-          2,
+          1,
           0,
           1,
           1,
-          0
+          1
         ],
         "top_digits": [
           1
         ],
         "top_votes": 4,
         "zero_digits": [
-          6,
-          9
+          6
         ]
       },
       {
@@ -5871,20 +6189,20 @@
         "label": "十位",
         "votes": [
           0,
-          2,
-          0,
-          2,
+          6,
           0,
           1,
-          5,
+          0,
           1,
-          2,
+          3,
+          1,
+          1,
           0
         ],
         "top_digits": [
-          6
+          1
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
           0,
           2,
@@ -5899,18 +6217,19 @@
           1,
           0,
           1,
+          3,
+          3,
+          1,
+          1,
           2,
-          5,
-          1,
-          1,
-          1,
           0,
           1
         ],
         "top_digits": [
+          3,
           4
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           1,
           8
@@ -6059,16 +6378,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          5,
-          8,
+          9,
+          1,
           3
         ],
         "pos_hits": [
           0,
-          0,
+          1,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -6094,13 +6413,13 @@
         "color": "#f43f5e",
         "digits": [
           8,
-          3,
-          4
+          1,
+          7
         ],
         "pos_hits": [
           0,
-          0,
-          1
+          1,
+          0
         ],
         "hit_count": 1,
         "prize": 0
@@ -6111,15 +6430,15 @@
         "color": "#eab308",
         "digits": [
           1,
-          6,
+          1,
           4
         ],
         "pos_hits": [
           0,
-          0,
+          1,
           1
         ],
-        "hit_count": 1,
+        "hit_count": 2,
         "prize": 0
       },
       {
@@ -6128,13 +6447,13 @@
         "color": "#fbbf24",
         "digits": [
           1,
-          6,
-          4
+          1,
+          3
         ],
         "pos_hits": [
           0,
-          0,
-          1
+          1,
+          0
         ],
         "hit_count": 1,
         "prize": 0
@@ -6161,9 +6480,9 @@
           0,
           4,
           0,
+          2,
           1,
-          1,
-          1
+          0
         ],
         "top_digits": [
           2,
@@ -6173,7 +6492,8 @@
         "zero_digits": [
           3,
           4,
-          6
+          6,
+          9
         ]
       },
       {
@@ -6184,19 +6504,20 @@
           1,
           1,
           1,
-          1,
+          0,
           2,
           0,
           1,
-          6,
+          7,
           0
         ],
         "top_digits": [
           8
         ],
-        "top_votes": 6,
+        "top_votes": 7,
         "zero_digits": [
           0,
+          4,
           6,
           9
         ]
@@ -6206,12 +6527,12 @@
         "label": "个位",
         "votes": [
           1,
-          1,
+          2,
           5,
           1,
           2,
           2,
-          1,
+          0,
           0,
           0,
           0
@@ -6221,6 +6542,7 @@
         ],
         "top_votes": 5,
         "zero_digits": [
+          6,
           7,
           8,
           9
@@ -6369,16 +6691,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          9,
+          7,
           1,
-          6
+          1
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -6404,7 +6726,7 @@
         "color": "#f43f5e",
         "digits": [
           2,
-          4,
+          8,
           3
         ],
         "pos_hits": [
@@ -6466,8 +6788,8 @@
         "votes": [
           0,
           0,
-          4,
-          4,
+          6,
+          2,
           1,
           0,
           1,
@@ -6476,10 +6798,9 @@
           1
         ],
         "top_digits": [
-          2,
-          3
+          2
         ],
-        "top_votes": 4,
+        "top_votes": 6,
         "zero_digits": [
           0,
           1,
@@ -6492,14 +6813,14 @@
         "label": "十位",
         "votes": [
           0,
-          1,
           0,
-          2,
+          0,
+          1,
           6,
           0,
           0,
-          2,
-          0,
+          3,
+          1,
           2
         ],
         "top_digits": [
@@ -6508,10 +6829,10 @@
         "top_votes": 6,
         "zero_digits": [
           0,
+          1,
           2,
           5,
-          6,
-          8
+          6
         ]
       },
       {
@@ -6702,15 +7023,15 @@
         "color": "#6366f1",
         "digits": [
           7,
-          3,
+          8,
           2
         ],
         "pos_hits": [
           0,
-          1,
+          0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -6718,8 +7039,8 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          3,
-          1,
+          2,
+          7,
           8
         ],
         "pos_hits": [
@@ -6752,7 +7073,7 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          3,
+          2,
           4,
           3
         ],
@@ -6781,19 +7102,19 @@
         "votes": [
           1,
           1,
-          5,
+          2,
           0,
           1,
           0,
           2,
-          1,
           2,
+          4,
           0
         ],
         "top_digits": [
-          2
+          8
         ],
-        "top_votes": 5,
+        "top_votes": 4,
         "zero_digits": [
           3,
           5,
@@ -6804,10 +7125,10 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          1,
           0,
-          5,
-          2,
+          0,
+          4,
+          4,
           0,
           0,
           0,
@@ -6816,10 +7137,12 @@
           2
         ],
         "top_digits": [
-          2
+          2,
+          3
         ],
-        "top_votes": 5,
+        "top_votes": 4,
         "zero_digits": [
+          0,
           1,
           4,
           5,
@@ -6996,7 +7319,7 @@
         "color": "#14b8a6",
         "digits": [
           4,
-          0,
+          3,
           9
         ],
         "pos_hits": [
@@ -7029,7 +7352,7 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          2,
+          7,
           9,
           3
         ],
@@ -7046,8 +7369,8 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          2,
-          2,
+          8,
+          3,
           8
         ],
         "pos_hits": [
@@ -7063,7 +7386,7 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          2,
+          8,
           2,
           8
         ],
@@ -7092,9 +7415,9 @@
         "votes": [
           1,
           2,
-          3,
           1,
-          3,
+          1,
+          5,
           0,
           0,
           1,
@@ -7102,10 +7425,9 @@
           2
         ],
         "top_digits": [
-          2,
           4
         ],
-        "top_votes": 3,
+        "top_votes": 5,
         "zero_digits": [
           5,
           6,
@@ -7116,21 +7438,22 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          2,
+          3,
           1,
           0,
           1,
-          1,
-          0,
           2,
-          5,
+          0,
+          3,
+          2,
           1,
           0
         ],
         "top_digits": [
-          7
+          0,
+          6
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           2,
           5,
@@ -7142,14 +7465,14 @@
         "label": "个位",
         "votes": [
           1,
-          1,
+          2,
           1,
           1,
           0,
           0,
           1,
           2,
-          1,
+          0,
           5
         ],
         "top_digits": [
@@ -7158,7 +7481,8 @@
         "top_votes": 5,
         "zero_digits": [
           4,
-          5
+          5,
+          8
         ]
       }
     ],
@@ -7304,8 +7628,8 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          2,
-          7,
+          4,
+          4,
           9
         ],
         "pos_hits": [
@@ -7340,14 +7664,14 @@
         "digits": [
           1,
           7,
-          8
+          1
         ],
         "pos_hits": [
           0,
           0,
-          0
+          1
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -7356,7 +7680,7 @@
         "color": "#eab308",
         "digits": [
           4,
-          7,
+          6,
           9
         ],
         "pos_hits": [
@@ -7372,8 +7696,8 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          2,
-          7,
+          4,
+          0,
           9
         ],
         "pos_hits": [
@@ -7399,22 +7723,24 @@
         "pos": 0,
         "label": "百位",
         "votes": [
-          1,
+          0,
           1,
           1,
           1,
           0,
           2,
           0,
-          2,
-          5,
+          4,
+          4,
           0
         ],
         "top_digits": [
+          7,
           8
         ],
-        "top_votes": 5,
+        "top_votes": 4,
         "zero_digits": [
+          0,
           4,
           6,
           9
@@ -7427,10 +7753,10 @@
           0,
           1,
           0,
-          2,
+          1,
           1,
           3,
-          1,
+          2,
           1,
           3,
           1
@@ -7453,9 +7779,9 @@
           1,
           1,
           5,
-          2,
           1,
-          0,
+          1,
+          1,
           0,
           2,
           1
@@ -7466,7 +7792,6 @@
         "top_votes": 5,
         "zero_digits": [
           0,
-          6,
           7
         ]
       }
@@ -7614,7 +7939,7 @@
         "color": "#14b8a6",
         "digits": [
           7,
-          3,
+          6,
           9
         ],
         "pos_hits": [
@@ -7630,9 +7955,9 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          0,
+          7,
           8,
-          4
+          6
         ],
         "pos_hits": [
           0,
@@ -7664,7 +7989,7 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          8,
+          7,
           8,
           3
         ],
@@ -7762,13 +8087,13 @@
           0,
           1,
           0,
-          2,
+          1,
           1,
           0,
-          0,
+          2,
           6,
           1,
-          2
+          1
         ],
         "top_digits": [
           7
@@ -7777,8 +8102,7 @@
         "zero_digits": [
           0,
           2,
-          5,
-          6
+          5
         ]
       }
     ],
@@ -7926,7 +8250,7 @@
         "digits": [
           7,
           4,
-          9
+          6
         ],
         "pos_hits": [
           0,
@@ -7943,7 +8267,7 @@
         "digits": [
           7,
           9,
-          3
+          6
         ],
         "pos_hits": [
           0,
@@ -8021,9 +8345,9 @@
         "votes": [
           0,
           2,
-          2,
+          1,
           0,
-          5,
+          6,
           0,
           1,
           1,
@@ -8033,7 +8357,7 @@
         "top_digits": [
           4
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
           0,
           3,
@@ -8045,22 +8369,22 @@
         "label": "十位",
         "votes": [
           2,
+          0,
+          1,
+          5,
+          1,
           1,
           1,
           2,
           0,
-          1,
-          1,
-          5,
-          0,
           0
         ],
         "top_digits": [
-          7
+          3
         ],
         "top_votes": 5,
         "zero_digits": [
-          4,
+          1,
           8,
           9
         ]
@@ -8070,7 +8394,7 @@
         "label": "个位",
         "votes": [
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -8078,15 +8402,14 @@
           1,
           3,
           0,
-          7
+          6
         ],
         "top_digits": [
           9
         ],
-        "top_votes": 7,
+        "top_votes": 6,
         "zero_digits": [
           0,
-          1,
           2,
           3,
           4,
@@ -8237,15 +8560,15 @@
         "color": "#14b8a6",
         "digits": [
           7,
-          1,
+          4,
           9
         ],
         "pos_hits": [
           0,
-          1,
+          0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -8254,7 +8577,7 @@
         "color": "#6366f1",
         "digits": [
           8,
-          7,
+          3,
           9
         ],
         "pos_hits": [
@@ -8270,16 +8593,16 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
+          4,
           2,
-          2,
-          9
+          1
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -8288,7 +8611,7 @@
         "color": "#eab308",
         "digits": [
           4,
-          7,
+          3,
           9
         ],
         "pos_hits": [
@@ -8305,7 +8628,7 @@
         "color": "#fbbf24",
         "digits": [
           4,
-          7,
+          3,
           9
         ],
         "pos_hits": [
@@ -8332,50 +8655,48 @@
         "label": "百位",
         "votes": [
           0,
-          0,
-          6,
+          1,
+          5,
           2,
           1,
           1,
           0,
-          1,
+          0,
           2,
-          0
+          1
         ],
         "top_digits": [
           2
         ],
-        "top_votes": 6,
+        "top_votes": 5,
         "zero_digits": [
           0,
-          1,
           6,
-          9
+          7
         ]
       },
       {
         "pos": 1,
         "label": "十位",
         "votes": [
-          5,
+          2,
           1,
-          3,
+          5,
           0,
           0,
-          0,
+          1,
           0,
           2,
           2,
           0
         ],
         "top_digits": [
-          0
+          2
         ],
         "top_votes": 5,
         "zero_digits": [
           3,
           4,
-          5,
           6,
           9
         ]
@@ -8387,16 +8708,16 @@
           1,
           0,
           1,
-          3,
+          1,
           1,
           0,
-          1,
+          3,
           2,
           3,
           1
         ],
         "top_digits": [
-          3,
+          6,
           8
         ],
         "top_votes": 3,
@@ -8548,8 +8869,8 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          7,
-          0,
+          9,
+          5,
           6
         ],
         "pos_hits": [
@@ -8567,7 +8888,7 @@
         "digits": [
           8,
           0,
-          3
+          6
         ],
         "pos_hits": [
           0,
@@ -8582,7 +8903,7 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          2,
+          1,
           2,
           3
         ],
@@ -8600,8 +8921,8 @@
         "color": "#eab308",
         "digits": [
           2,
-          0,
-          3
+          2,
+          6
         ],
         "pos_hits": [
           0,
@@ -8617,7 +8938,7 @@
         "color": "#fbbf24",
         "digits": [
           2,
-          0,
+          2,
           8
         ],
         "pos_hits": [
@@ -8645,24 +8966,24 @@
         "votes": [
           1,
           0,
-          7,
+          8,
+          1,
+          0,
           1,
           0,
           0,
-          0,
-          1,
-          3,
+          2,
           0
         ],
         "top_digits": [
           2
         ],
-        "top_votes": 7,
+        "top_votes": 8,
         "zero_digits": [
           1,
           4,
-          5,
           6,
+          7,
           9
         ]
       },
@@ -8670,10 +8991,10 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          2,
+          1,
           2,
           3,
-          1,
+          2,
           0,
           0,
           3,
@@ -8861,7 +9182,7 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          7,
+          5,
           1,
           6
         ],
@@ -8878,8 +9199,8 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          8,
-          0,
+          2,
+          3,
           9
         ],
         "pos_hits": [
@@ -8962,15 +9283,16 @@
           1,
           1,
           1,
-          4,
+          3,
           1,
-          2,
+          3,
           0
         ],
         "top_digits": [
-          6
+          6,
+          8
         ],
-        "top_votes": 4,
+        "top_votes": 3,
         "zero_digits": [
           0,
           9
@@ -9008,24 +9330,24 @@
         "label": "个位",
         "votes": [
           1,
-          3,
-          1,
-          1,
-          1,
-          0,
-          1,
           5,
+          1,
+          1,
           0,
-          0
+          0,
+          1,
+          2,
+          0,
+          2
         ],
         "top_digits": [
-          7
+          1
         ],
         "top_votes": 5,
         "zero_digits": [
+          4,
           5,
-          8,
-          9
+          8
         ]
       }
     ],
@@ -9173,24 +9495,7 @@
         "digits": [
           2,
           8,
-          7
-        ],
-        "pos_hits": [
-          0,
-          0,
-          1
-        ],
-        "hit_count": 1,
-        "prize": 0
-      },
-      {
-        "model": "lstm",
-        "label": "LSTM",
-        "color": "#6366f1",
-        "digits": [
-          6,
-          3,
-          4
+          9
         ],
         "pos_hits": [
           0,
@@ -9201,12 +9506,12 @@
         "prize": 0
       },
       {
-        "model": "transformer",
-        "label": "Transformer",
-        "color": "#f43f5e",
+        "model": "lstm",
+        "label": "LSTM",
+        "color": "#6366f1",
         "digits": [
           6,
-          8,
+          3,
           7
         ],
         "pos_hits": [
@@ -9215,6 +9520,23 @@
           1
         ],
         "hit_count": 1,
+        "prize": 0
+      },
+      {
+        "model": "transformer",
+        "label": "Transformer",
+        "color": "#f43f5e",
+        "digits": [
+          6,
+          8,
+          9
+        ],
+        "pos_hits": [
+          0,
+          0,
+          0
+        ],
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -9224,14 +9546,14 @@
         "digits": [
           6,
           8,
-          7
+          1
         ],
         "pos_hits": [
           0,
           0,
-          1
+          0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -9239,16 +9561,16 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          6,
           8,
-          7
+          8,
+          1
         ],
         "pos_hits": [
           0,
           0,
-          1
+          0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       }
     ]
@@ -9266,23 +9588,23 @@
         "pos": 0,
         "label": "百位",
         "votes": [
+          0,
           1,
-          1,
-          4,
+          6,
           0,
           1,
           0,
           1,
           1,
           0,
-          4
+          3
         ],
         "top_digits": [
-          2,
-          9
+          2
         ],
-        "top_votes": 4,
+        "top_votes": 6,
         "zero_digits": [
+          0,
           3,
           5,
           8
@@ -9293,12 +9615,12 @@
         "label": "十位",
         "votes": [
           0,
-          0,
-          2,
           1,
           2,
-          5,
+          1,
           0,
+          5,
+          1,
           1,
           2,
           0
@@ -9309,8 +9631,7 @@
         "top_votes": 5,
         "zero_digits": [
           0,
-          1,
-          6,
+          4,
           9
         ]
       },
@@ -9483,8 +9804,8 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          0,
-          4,
+          2,
+          6,
           9
         ],
         "pos_hits": [
@@ -9518,7 +9839,7 @@
         "color": "#f43f5e",
         "digits": [
           4,
-          4,
+          1,
           8
         ],
         "pos_hits": [
@@ -9534,16 +9855,16 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          9,
+          2,
           5,
           9
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -9579,21 +9900,20 @@
         "label": "百位",
         "votes": [
           0,
-          3,
+          5,
           1,
           1,
           1,
           2,
           1,
           1,
-          3,
+          1,
           0
         ],
         "top_digits": [
-          1,
-          8
+          1
         ],
-        "top_votes": 3,
+        "top_votes": 5,
         "zero_digits": [
           0,
           9
@@ -9606,21 +9926,23 @@
           0,
           2,
           1,
-          2,
+          4,
           1,
           0,
-          1,
-          5,
+          0,
+          4,
           0,
           1
         ],
         "top_digits": [
+          3,
           7
         ],
-        "top_votes": 5,
+        "top_votes": 4,
         "zero_digits": [
           0,
           5,
+          6,
           8
         ]
       },
@@ -9631,22 +9953,24 @@
           1,
           0,
           0,
-          2,
-          5,
+          4,
+          4,
           2,
           1,
           0,
           1,
-          1
+          0
         ],
         "top_digits": [
+          3,
           4
         ],
-        "top_votes": 5,
+        "top_votes": 4,
         "zero_digits": [
           1,
           2,
-          7
+          7,
+          9
         ]
       }
     ],
@@ -9793,23 +10117,6 @@
         "color": "#14b8a6",
         "digits": [
           5,
-          6,
-          9
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "lstm",
-        "label": "LSTM",
-        "color": "#6366f1",
-        "digits": [
-          3,
           3,
           3
         ],
@@ -9822,12 +10129,12 @@
         "prize": 0
       },
       {
-        "model": "transformer",
-        "label": "Transformer",
-        "color": "#f43f5e",
+        "model": "lstm",
+        "label": "LSTM",
+        "color": "#6366f1",
         "digits": [
-          8,
-          1,
+          3,
+          3,
           4
         ],
         "pos_hits": [
@@ -9839,20 +10146,37 @@
         "prize": 0
       },
       {
-        "model": "ensemble",
-        "label": "集成投票",
-        "color": "#eab308",
+        "model": "transformer",
+        "label": "Transformer",
+        "color": "#f43f5e",
         "digits": [
-          8,
-          7,
-          4
+          1,
+          1,
+          3
         ],
         "pos_hits": [
           0,
           0,
-          0
+          1
         ],
-        "hit_count": 0,
+        "hit_count": 1,
+        "prize": 0
+      },
+      {
+        "model": "ensemble",
+        "label": "集成投票",
+        "color": "#eab308",
+        "digits": [
+          1,
+          3,
+          3
+        ],
+        "pos_hits": [
+          0,
+          0,
+          1
+        ],
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -9889,10 +10213,10 @@
         "votes": [
           0,
           0,
-          8,
+          7,
           1,
           1,
-          1,
+          2,
           0,
           2,
           0,
@@ -9901,7 +10225,7 @@
         "top_digits": [
           2
         ],
-        "top_votes": 8,
+        "top_votes": 7,
         "zero_digits": [
           0,
           1,
@@ -9917,18 +10241,19 @@
           1,
           2,
           1,
-          4,
+          3,
           0,
           0,
           1,
-          2,
+          3,
           1,
           1
         ],
         "top_digits": [
-          3
+          3,
+          7
         ],
-        "top_votes": 4,
+        "top_votes": 3,
         "zero_digits": [
           4,
           5
@@ -10103,7 +10428,7 @@
         "color": "#14b8a6",
         "digits": [
           2,
-          1,
+          3,
           7
         ],
         "pos_hits": [
@@ -10136,8 +10461,8 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          2,
-          3,
+          5,
+          1,
           9
         ],
         "pos_hits": [
@@ -10171,7 +10496,7 @@
         "color": "#fbbf24",
         "digits": [
           2,
-          3,
+          7,
           3
         ],
         "pos_hits": [
@@ -10252,16 +10577,16 @@
           1,
           1,
           1,
-          6,
+          5,
           0,
           2,
           0,
-          1
+          2
         ],
         "top_digits": [
           5
         ],
-        "top_votes": 6,
+        "top_votes": 5,
         "zero_digits": [
           0,
           6,
@@ -10447,7 +10772,7 @@
         "digits": [
           2,
           8,
-          5
+          9
         ],
         "pos_hits": [
           0,
@@ -10511,10 +10836,10 @@
           2,
           5,
           1,
-          1,
-          1,
-          1,
           0,
+          1,
+          1,
+          1,
           1
         ],
         "top_digits": [
@@ -10523,7 +10848,7 @@
         "top_votes": 5,
         "zero_digits": [
           1,
-          8
+          5
         ]
       },
       {
@@ -10533,16 +10858,16 @@
           2,
           2,
           1,
-          3,
-          0,
           2,
+          0,
+          3,
           0,
           3,
           0,
           0
         ],
         "top_digits": [
-          3,
+          5,
           7
         ],
         "top_votes": 3,
@@ -10559,8 +10884,8 @@
         "votes": [
           0,
           1,
-          4,
-          4,
+          2,
+          6,
           1,
           0,
           0,
@@ -10569,10 +10894,9 @@
           1
         ],
         "top_digits": [
-          2,
           3
         ],
-        "top_votes": 4,
+        "top_votes": 6,
         "zero_digits": [
           0,
           5,
@@ -10756,16 +11080,16 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          5,
+          8,
           1,
-          2
+          3
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -10775,7 +11099,7 @@
         "digits": [
           3,
           7,
-          2
+          3
         ],
         "pos_hits": [
           0,
@@ -10791,7 +11115,7 @@
         "color": "#fbbf24",
         "digits": [
           3,
-          3,
+          5,
           3
         ],
         "pos_hits": [
@@ -10845,10 +11169,10 @@
         "votes": [
           0,
           0,
-          6,
+          5,
           1,
           0,
-          2,
+          3,
           1,
           1,
           0,
@@ -10857,7 +11181,7 @@
         "top_digits": [
           2
         ],
-        "top_votes": 6,
+        "top_votes": 5,
         "zero_digits": [
           0,
           1,
@@ -10873,21 +11197,21 @@
           5,
           2,
           1,
-          1,
+          0,
           0,
           0,
           1,
           2,
-          0
+          1
         ],
         "top_digits": [
           1
         ],
         "top_votes": 5,
         "zero_digits": [
+          4,
           5,
-          6,
-          9
+          6
         ]
       }
     ],
@@ -11034,15 +11358,15 @@
         "color": "#14b8a6",
         "digits": [
           7,
-          2,
-          8
+          5,
+          9
         ],
         "pos_hits": [
           0,
-          0,
+          1,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -11052,7 +11376,7 @@
         "digits": [
           9,
           2,
-          4
+          8
         ],
         "pos_hits": [
           0,
@@ -11128,23 +11452,25 @@
         "pos": 0,
         "label": "百位",
         "votes": [
-          1,
-          1,
-          5,
           2,
           1,
+          3,
+          3,
+          2,
           0,
           1,
-          1,
+          0,
           0,
           1
         ],
         "top_digits": [
-          2
+          2,
+          3
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           5,
+          7,
           8
         ]
       },
@@ -11153,22 +11479,21 @@
         "label": "十位",
         "votes": [
           1,
+          1,
+          1,
+          1,
+          1,
           0,
           2,
-          1,
-          1,
-          0,
-          1,
-          5,
+          4,
           1,
           1
         ],
         "top_digits": [
           7
         ],
-        "top_votes": 5,
+        "top_votes": 4,
         "zero_digits": [
-          1,
           5
         ]
       },
@@ -11343,8 +11668,8 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          7,
-          2,
+          0,
+          1,
           9
         ],
         "pos_hits": [
@@ -11361,7 +11686,7 @@
         "color": "#6366f1",
         "digits": [
           1,
-          2,
+          6,
           4
         ],
         "pos_hits": [
@@ -11377,8 +11702,8 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
+          4,
           2,
-          7,
           9
         ],
         "pos_hits": [
@@ -11411,7 +11736,7 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          2,
+          3,
           7,
           4
         ],
@@ -11440,20 +11765,19 @@
         "votes": [
           2,
           1,
-          3,
-          0,
-          3,
           2,
+          0,
+          1,
+          5,
           0,
           1,
           0,
           1
         ],
         "top_digits": [
-          2,
-          4
+          5
         ],
-        "top_votes": 3,
+        "top_votes": 5,
         "zero_digits": [
           3,
           6,
@@ -11464,9 +11788,9 @@
         "pos": 1,
         "label": "十位",
         "votes": [
+          0,
           1,
-          1,
-          1,
+          2,
           0,
           1,
           0,
@@ -11480,6 +11804,7 @@
         ],
         "top_votes": 5,
         "zero_digits": [
+          0,
           3,
           5
         ]
@@ -11495,8 +11820,8 @@
           0,
           2,
           2,
-          1,
           0,
+          1,
           3
         ],
         "top_digits": [
@@ -11507,7 +11832,7 @@
         "zero_digits": [
           1,
           4,
-          8
+          7
         ]
       }
     ],
@@ -11670,16 +11995,16 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          4,
-          0,
-          7
+          5,
+          2,
+          8
         ],
         "pos_hits": [
-          1,
-          1,
+          0,
+          0,
           0
         ],
-        "hit_count": 2,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -11704,16 +12029,16 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          4,
+          5,
           8,
           9
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -11721,7 +12046,7 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          2,
+          5,
           8,
           2
         ],
@@ -11752,19 +12077,20 @@
           1,
           2,
           1,
+          3,
           5,
-          2,
-          1,
+          0,
           1,
           0,
           0
         ],
         "top_digits": [
-          4
+          5
         ],
         "top_votes": 5,
         "zero_digits": [
           0,
+          6,
           8,
           9
         ]
@@ -11775,10 +12101,10 @@
         "votes": [
           0,
           2,
-          6,
+          5,
           0,
           0,
-          1,
+          2,
           2,
           2,
           0,
@@ -11787,7 +12113,7 @@
         "top_digits": [
           2
         ],
-        "top_votes": 6,
+        "top_votes": 5,
         "zero_digits": [
           0,
           3,
@@ -11800,24 +12126,22 @@
         "pos": 2,
         "label": "个位",
         "votes": [
-          0,
+          1,
           0,
           1,
           0,
           0,
           2,
-          4,
+          5,
           1,
           1,
-          4
+          2
         ],
         "top_digits": [
-          6,
-          9
+          6
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
-          0,
           1,
           3,
           4
@@ -11967,8 +12291,8 @@
         "color": "#14b8a6",
         "digits": [
           5,
-          2,
-          9
+          5,
+          8
         ],
         "pos_hits": [
           0,
@@ -11983,7 +12307,7 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          6,
+          5,
           2,
           9
         ],
@@ -12002,7 +12326,7 @@
         "digits": [
           7,
           1,
-          8
+          0
         ],
         "pos_hits": [
           0,
@@ -12017,9 +12341,9 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          4,
+          5,
           2,
-          9
+          6
         ],
         "pos_hits": [
           0,
@@ -12034,7 +12358,7 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          4,
+          5,
           2,
           6
         ],
@@ -12063,10 +12387,10 @@
         "votes": [
           1,
           1,
-          7,
+          5,
           1,
           2,
-          0,
+          2,
           1,
           0,
           0,
@@ -12075,9 +12399,8 @@
         "top_digits": [
           2
         ],
-        "top_votes": 7,
+        "top_votes": 5,
         "zero_digits": [
-          5,
           7,
           8,
           9
@@ -12088,11 +12411,11 @@
         "label": "十位",
         "votes": [
           1,
-          2,
+          1,
           0,
           1,
           1,
-          1,
+          2,
           0,
           5,
           1,
@@ -12113,13 +12436,13 @@
         "votes": [
           1,
           1,
-          2,
+          3,
           0,
           0,
           0,
           0,
           1,
-          2,
+          1,
           6
         ],
         "top_digits": [
@@ -12277,7 +12600,7 @@
         "color": "#14b8a6",
         "digits": [
           2,
-          1,
+          5,
           9
         ],
         "pos_hits": [
@@ -12293,9 +12616,9 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          2,
+          5,
           8,
-          8
+          2
         ],
         "pos_hits": [
           0,
@@ -12310,7 +12633,7 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          2,
+          5,
           3,
           8
         ],
@@ -12373,19 +12696,20 @@
         "votes": [
           0,
           0,
-          5,
-          1,
+          2,
           1,
           2,
+          3,
           1,
           0,
-          2,
+          3,
           1
         ],
         "top_digits": [
-          2
+          5,
+          8
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           0,
           1,
@@ -12401,16 +12725,17 @@
           1,
           1,
           2,
-          1,
-          2,
+          3,
+          3,
           0,
-          4,
+          1,
           1
         ],
         "top_digits": [
-          8
+          5,
+          6
         ],
-        "top_votes": 4,
+        "top_votes": 3,
         "zero_digits": [
           0,
           7
@@ -12424,11 +12749,11 @@
           0,
           1,
           1,
-          0,
+          1,
           0,
           6,
           2,
-          2,
+          1,
           0
         ],
         "top_digits": [
@@ -12437,7 +12762,6 @@
         "top_votes": 6,
         "zero_digits": [
           1,
-          4,
           5,
           9
         ]
@@ -12586,8 +12910,8 @@
         "color": "#14b8a6",
         "digits": [
           5,
-          8,
-          3
+          5,
+          4
         ],
         "pos_hits": [
           0,
@@ -12619,9 +12943,9 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          2,
+          4,
           1,
-          8
+          3
         ],
         "pos_hits": [
           0,
@@ -12636,8 +12960,8 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          2,
-          8,
+          5,
+          6,
           6
         ],
         "pos_hits": [
@@ -12653,8 +12977,8 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          2,
           8,
+          5,
           6
         ],
         "pos_hits": [
@@ -12682,19 +13006,20 @@
         "votes": [
           1,
           0,
-          6,
+          4,
           1,
           2,
           0,
           0,
           0,
-          2,
+          4,
           1
         ],
         "top_digits": [
-          2
+          2,
+          8
         ],
-        "top_votes": 6,
+        "top_votes": 4,
         "zero_digits": [
           1,
           5,
@@ -12707,25 +13032,23 @@
         "label": "十位",
         "votes": [
           1,
-          4,
+          2,
           0,
           1,
           0,
+          1,
           0,
-          0,
-          4,
+          5,
           1,
           2
         ],
         "top_digits": [
-          1,
           7
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           2,
           4,
-          5,
           6
         ]
       },
@@ -12734,14 +13057,14 @@
         "label": "个位",
         "votes": [
           1,
-          0,
+          1,
+          1,
           1,
           0,
           0,
-          1,
           1,
           6,
-          1,
+          0,
           2
         ],
         "top_digits": [
@@ -12749,9 +13072,9 @@
         ],
         "top_votes": 6,
         "zero_digits": [
-          1,
-          3,
-          4
+          4,
+          5,
+          8
         ]
       }
     ],
@@ -12898,8 +13221,8 @@
         "color": "#14b8a6",
         "digits": [
           8,
-          1,
-          5
+          5,
+          1
         ],
         "pos_hits": [
           1,
@@ -12916,7 +13239,7 @@
         "digits": [
           8,
           1,
-          8
+          3
         ],
         "pos_hits": [
           1,
@@ -12931,16 +13254,16 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          2,
+          8,
           7,
           7
         ],
         "pos_hits": [
-          0,
+          1,
           0,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -12948,16 +13271,16 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          2,
+          8,
           7,
           7
         ],
         "pos_hits": [
-          0,
+          1,
           0,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -12966,7 +13289,7 @@
         "color": "#fbbf24",
         "digits": [
           2,
-          1,
+          7,
           7
         ],
         "pos_hits": [
@@ -12996,11 +13319,11 @@
           2,
           5,
           1,
-          1,
           0,
           0,
+          0,
           1,
-          1,
+          2,
           1
         ],
         "top_digits": [
@@ -13008,6 +13331,7 @@
         ],
         "top_votes": 5,
         "zero_digits": [
+          4,
           5,
           6
         ]
@@ -13017,20 +13341,21 @@
         "label": "十位",
         "votes": [
           0,
-          6,
+          4,
           0,
-          3,
+          4,
           0,
-          1,
+          2,
           0,
           1,
           0,
           2
         ],
         "top_digits": [
-          1
+          1,
+          3
         ],
-        "top_votes": 6,
+        "top_votes": 4,
         "zero_digits": [
           0,
           2,
@@ -13046,13 +13371,13 @@
           1,
           1,
           0,
-          1,
           2,
+          1,
           1,
           0,
           5,
-          2,
-          0
+          1,
+          1
         ],
         "top_digits": [
           7
@@ -13060,8 +13385,7 @@
         "top_votes": 5,
         "zero_digits": [
           2,
-          6,
-          9
+          6
         ]
       }
     ],
@@ -13208,8 +13532,8 @@
         "color": "#14b8a6",
         "digits": [
           8,
-          1,
-          1
+          5,
+          9
         ],
         "pos_hits": [
           0,
@@ -13226,7 +13550,7 @@
         "digits": [
           1,
           7,
-          8
+          3
         ],
         "pos_hits": [
           1,
@@ -13241,9 +13565,9 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          4,
+          8,
           1,
-          4
+          1
         ],
         "pos_hits": [
           0,
@@ -13276,7 +13600,7 @@
         "color": "#fbbf24",
         "digits": [
           2,
-          1,
+          3,
           7
         ],
         "pos_hits": [
@@ -13327,10 +13651,10 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          1,
-          1,
-          1,
           0,
+          1,
+          1,
+          1,
           1,
           0,
           0,
@@ -13343,7 +13667,7 @@
         ],
         "top_votes": 5,
         "zero_digits": [
-          3,
+          0,
           5,
           6
         ]
@@ -13360,8 +13684,8 @@
           2,
           0,
           7,
-          1,
-          2
+          0,
+          3
         ],
         "top_digits": [
           7
@@ -13372,7 +13696,8 @@
           1,
           3,
           4,
-          6
+          6,
+          8
         ]
       }
     ],
@@ -13536,15 +13861,15 @@
         "color": "#6366f1",
         "digits": [
           1,
-          0,
-          8
+          3,
+          7
         ],
         "pos_hits": [
           0,
-          0,
+          1,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -13554,7 +13879,7 @@
         "digits": [
           8,
           2,
-          7
+          9
         ],
         "pos_hits": [
           0,
@@ -13638,11 +13963,11 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          0,
+          1,
           2,
           1,
           0,
-          1,
+          0,
           1,
           1,
           1,
@@ -13654,8 +13979,8 @@
         ],
         "top_votes": 5,
         "zero_digits": [
-          0,
-          3
+          3,
+          4
         ]
       },
       {
@@ -13827,7 +14152,7 @@
         "color": "#14b8a6",
         "digits": [
           5,
-          4,
+          0,
           5
         ],
         "pos_hits": [
@@ -13922,26 +14247,25 @@
         "label": "百位",
         "votes": [
           0,
-          1,
-          3,
-          1,
-          6,
-          0,
-          0,
-          0,
-          0,
-          2
-        ],
-        "top_digits": [
-          4
-        ],
-        "top_votes": 6,
-        "zero_digits": [
           0,
           5,
-          6,
-          7,
-          8
+          1,
+          3,
+          0,
+          2,
+          0,
+          1,
+          1
+        ],
+        "top_digits": [
+          2
+        ],
+        "top_votes": 5,
+        "zero_digits": [
+          0,
+          1,
+          5,
+          7
         ]
       },
       {
@@ -13974,21 +14298,20 @@
         "label": "个位",
         "votes": [
           2,
-          1,
-          0,
-          0,
-          0,
-          4,
           2,
           0,
           0,
-          4
+          0,
+          5,
+          2,
+          0,
+          0,
+          2
         ],
         "top_digits": [
-          5,
-          9
+          5
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           2,
           3,
@@ -14140,7 +14463,7 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          4,
+          6,
           2,
           1
         ],
@@ -14157,9 +14480,9 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          9,
+          6,
           2,
-          9
+          1
         ],
         "pos_hits": [
           0,
@@ -14174,7 +14497,7 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          1,
+          8,
           2,
           9
         ],
@@ -14191,7 +14514,7 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          4,
+          2,
           2,
           5
         ],
@@ -14208,9 +14531,9 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          4,
           2,
-          9
+          2,
+          5
         ],
         "pos_hits": [
           0,
@@ -14261,18 +14584,18 @@
         "label": "十位",
         "votes": [
           2,
-          3,
           5,
+          2,
           0,
           0,
-          1,
+          2,
           0,
           0,
           1,
           1
         ],
         "top_digits": [
-          2
+          1
         ],
         "top_votes": 5,
         "zero_digits": [
@@ -14292,22 +14615,20 @@
           2,
           0,
           0,
-          4,
-          0,
-          4,
+          5,
+          1,
+          2,
           1
         ],
         "top_digits": [
-          6,
-          8
+          6
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           0,
           2,
           4,
-          5,
-          7
+          5
         ]
       }
     ],
@@ -14454,8 +14775,8 @@
         "color": "#14b8a6",
         "digits": [
           4,
-          2,
-          8
+          5,
+          7
         ],
         "pos_hits": [
           0,
@@ -14505,8 +14826,8 @@
         "color": "#eab308",
         "digits": [
           0,
-          2,
-          8
+          1,
+          6
         ],
         "pos_hits": [
           1,
@@ -14522,7 +14843,7 @@
         "color": "#fbbf24",
         "digits": [
           2,
-          2,
+          1,
           6
         ],
         "pos_hits": [
@@ -14574,24 +14895,22 @@
         "label": "十位",
         "votes": [
           0,
+          1,
+          2,
           0,
-          4,
           0,
-          0,
-          4,
+          5,
           2,
           2,
           0,
           1
         ],
         "top_digits": [
-          2,
           5
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           0,
-          1,
           3,
           4,
           8
@@ -14609,8 +14928,8 @@
           1,
           5,
           2,
-          3,
-          0
+          2,
+          1
         ],
         "top_digits": [
           6
@@ -14619,8 +14938,7 @@
         "zero_digits": [
           0,
           3,
-          4,
-          9
+          4
         ]
       }
     ],
@@ -14767,25 +15085,8 @@
         "color": "#14b8a6",
         "digits": [
           4,
-          6,
-          8
-        ],
-        "pos_hits": [
-          0,
-          1,
-          0
-        ],
-        "hit_count": 1,
-        "prize": 0
-      },
-      {
-        "model": "lstm",
-        "label": "LSTM",
-        "color": "#6366f1",
-        "digits": [
-          0,
-          2,
-          1
+          7,
+          9
         ],
         "pos_hits": [
           0,
@@ -14796,12 +15097,29 @@
         "prize": 0
       },
       {
+        "model": "lstm",
+        "label": "LSTM",
+        "color": "#6366f1",
+        "digits": [
+          0,
+          6,
+          1
+        ],
+        "pos_hits": [
+          0,
+          1,
+          0
+        ],
+        "hit_count": 1,
+        "prize": 0
+      },
+      {
         "model": "transformer",
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
           4,
-          7,
+          1,
           8
         ],
         "pos_hits": [
@@ -14818,7 +15136,7 @@
         "color": "#eab308",
         "digits": [
           4,
-          2,
+          5,
           6
         ],
         "pos_hits": [
@@ -14866,20 +15184,19 @@
           1,
           3,
           1,
-          7,
+          6,
           0,
-          0,
+          1,
           0,
           0
         ],
         "top_digits": [
           5
         ],
-        "top_votes": 7,
+        "top_votes": 6,
         "zero_digits": [
           1,
           6,
-          7,
           8,
           9
         ]
@@ -14890,11 +15207,11 @@
         "votes": [
           0,
           1,
-          1,
-          1,
-          1,
+          0,
           1,
           0,
+          1,
+          2,
           4,
           2,
           2
@@ -14905,7 +15222,8 @@
         "top_votes": 4,
         "zero_digits": [
           0,
-          6
+          2,
+          4
         ]
       },
       {
@@ -14913,7 +15231,7 @@
         "label": "个位",
         "votes": [
           1,
-          1,
+          0,
           0,
           0,
           5,
@@ -14921,13 +15239,14 @@
           1,
           0,
           2,
-          1
+          2
         ],
         "top_digits": [
           4
         ],
         "top_votes": 5,
         "zero_digits": [
+          1,
           2,
           3,
           7
@@ -15077,8 +15396,8 @@
         "color": "#14b8a6",
         "digits": [
           5,
-          4,
-          1
+          6,
+          9
         ],
         "pos_hits": [
           0,
@@ -15094,7 +15413,7 @@
         "color": "#6366f1",
         "digits": [
           0,
-          2,
+          6,
           5
         ],
         "pos_hits": [
@@ -15110,7 +15429,7 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          5,
+          7,
           8,
           8
         ],
@@ -15179,8 +15498,8 @@
           0,
           2,
           0,
-          0,
-          2
+          1,
+          1
         ],
         "top_digits": [
           1
@@ -15190,8 +15509,7 @@
           0,
           4,
           5,
-          7,
-          8
+          7
         ]
       },
       {
@@ -15200,11 +15518,11 @@
         "votes": [
           1,
           6,
-          1,
+          0,
           1,
           1,
           0,
-          2,
+          3,
           0,
           0,
           1
@@ -15214,6 +15532,7 @@
         ],
         "top_votes": 6,
         "zero_digits": [
+          2,
           5,
           7,
           8
@@ -15224,14 +15543,14 @@
         "label": "个位",
         "votes": [
           0,
-          0,
+          1,
           2,
           1,
           0,
           2,
           0,
           1,
-          2,
+          1,
           5
         ],
         "top_digits": [
@@ -15240,7 +15559,6 @@
         "top_votes": 5,
         "zero_digits": [
           0,
-          1,
           4,
           6
         ]
@@ -15390,7 +15708,7 @@
         "digits": [
           6,
           1,
-          8
+          1
         ],
         "pos_hits": [
           0,
@@ -15405,8 +15723,8 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          9,
-          2,
+          1,
+          6,
           9
         ],
         "pos_hits": [
@@ -15422,7 +15740,7 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          1,
+          8,
           3,
           9
         ],
@@ -15511,20 +15829,19 @@
         "votes": [
           1,
           0,
-          3,
+          1,
           2,
           0,
-          3,
+          2,
           1,
           0,
-          2,
+          5,
           1
         ],
         "top_digits": [
-          2,
-          5
+          8
         ],
-        "top_votes": 3,
+        "top_votes": 5,
         "zero_digits": [
           1,
           4,
@@ -15540,16 +15857,16 @@
           2,
           1,
           0,
-          2,
+          1,
           1,
           2,
           0,
-          5
+          6
         ],
         "top_digits": [
           9
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
           0,
           1,
@@ -15701,15 +16018,15 @@
         "color": "#14b8a6",
         "digits": [
           8,
-          2,
+          8,
           9
         ],
         "pos_hits": [
           0,
-          0,
+          1,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -15719,7 +16036,7 @@
         "digits": [
           2,
           2,
-          5
+          9
         ],
         "pos_hits": [
           0,
@@ -15752,15 +16069,15 @@
         "color": "#eab308",
         "digits": [
           2,
-          2,
+          8,
           9
         ],
         "pos_hits": [
           0,
-          0,
+          1,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -15769,15 +16086,15 @@
         "color": "#fbbf24",
         "digits": [
           2,
-          5,
+          8,
           9
         ],
         "pos_hits": [
           0,
-          0,
+          1,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       }
     ]
@@ -15797,19 +16114,20 @@
         "votes": [
           0,
           1,
-          6,
+          4,
           1,
           1,
           0,
           1,
           0,
-          2,
+          4,
           1
         ],
         "top_digits": [
-          2
+          2,
+          8
         ],
-        "top_votes": 6,
+        "top_votes": 4,
         "zero_digits": [
           0,
           5,
@@ -15821,10 +16139,10 @@
         "label": "十位",
         "votes": [
           1,
-          1,
+          2,
           2,
           0,
-          1,
+          0,
           0,
           1,
           6,
@@ -15837,6 +16155,7 @@
         "top_votes": 6,
         "zero_digits": [
           3,
+          4,
           5,
           8
         ]
@@ -15852,15 +16171,14 @@
           1,
           0,
           0,
-          3,
           2,
-          3
+          2,
+          4
         ],
         "top_digits": [
-          7,
           9
         ],
-        "top_votes": 3,
+        "top_votes": 4,
         "zero_digits": [
           2,
           5,
@@ -16010,7 +16328,7 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          2,
+          8,
           1,
           1
         ],
@@ -16045,15 +16363,15 @@
         "color": "#f43f5e",
         "digits": [
           4,
-          4,
+          1,
           8
         ],
         "pos_hits": [
           0,
-          1,
+          0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -16061,7 +16379,7 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          2,
+          8,
           7,
           9
         ],
@@ -16080,7 +16398,7 @@
         "digits": [
           2,
           7,
-          7
+          9
         ],
         "pos_hits": [
           0,
@@ -16107,19 +16425,20 @@
         "votes": [
           0,
           1,
-          5,
+          3,
           0,
-          1,
+          2,
           2,
           0,
           1,
           1,
-          2
+          3
         ],
         "top_digits": [
-          2
+          2,
+          9
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           0,
           3,
@@ -16130,26 +16449,24 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          6,
+          4,
           0,
           2,
           1,
-          0,
+          1,
           0,
           2,
           1,
-          0,
+          1,
           1
         ],
         "top_digits": [
           0
         ],
-        "top_votes": 6,
+        "top_votes": 4,
         "zero_digits": [
           1,
-          4,
-          5,
-          8
+          5
         ]
       },
       {
@@ -16159,18 +16476,19 @@
           1,
           0,
           2,
+          3,
           2,
-          1,
           0,
           0,
+          3,
           1,
-          5,
           1
         ],
         "top_digits": [
-          8
+          3,
+          7
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           1,
           5,
@@ -16321,7 +16639,7 @@
         "color": "#14b8a6",
         "digits": [
           2,
-          0,
+          4,
           3
         ],
         "pos_hits": [
@@ -16338,15 +16656,15 @@
         "color": "#6366f1",
         "digits": [
           9,
-          0,
-          8
+          8,
+          7
         ],
         "pos_hits": [
           0,
           0,
-          1
+          0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -16354,16 +16672,16 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          2,
+          4,
           0,
-          8
+          4
         ],
         "pos_hits": [
           0,
           0,
-          1
+          0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -16373,14 +16691,14 @@
         "digits": [
           2,
           0,
-          8
+          7
         ],
         "pos_hits": [
           0,
           0,
-          1
+          0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -16388,16 +16706,16 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          2,
+          9,
           0,
-          8
+          3
         ],
         "pos_hits": [
           0,
           0,
-          1
+          0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       }
     ]
@@ -16417,14 +16735,14 @@
         "votes": [
           1,
           1,
-          2,
-          0,
-          5,
-          2,
-          0,
           1,
           0,
-          1
+          5,
+          1,
+          0,
+          1,
+          1,
+          2
         ],
         "top_digits": [
           4
@@ -16432,8 +16750,7 @@
         "top_votes": 5,
         "zero_digits": [
           3,
-          6,
-          8
+          6
         ]
       },
       {
@@ -16441,21 +16758,20 @@
         "label": "十位",
         "votes": [
           0,
-          4,
+          7,
           1,
-          1,
+          2,
           0,
           1,
-          4,
-          2,
+          1,
+          1,
           0,
           0
         ],
         "top_digits": [
-          1,
-          6
+          1
         ],
-        "top_votes": 4,
+        "top_votes": 7,
         "zero_digits": [
           0,
           4,
@@ -16467,25 +16783,25 @@
         "pos": 2,
         "label": "个位",
         "votes": [
-          2,
-          2,
-          0,
-          0,
           1,
+          6,
           0,
           1,
           1,
+          0,
           1,
-          5
+          1,
+          0,
+          2
         ],
         "top_digits": [
-          9
+          1
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
           2,
-          3,
-          5
+          5,
+          8
         ]
       }
     ],
@@ -16631,9 +16947,9 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          5,
-          6,
-          9
+          8,
+          3,
+          1
         ],
         "pos_hits": [
           0,
@@ -16648,16 +16964,16 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          2,
-          6,
-          0
+          9,
+          1,
+          3
         ],
         "pos_hits": [
           0,
           0,
-          1
+          0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -16666,15 +16982,15 @@
         "color": "#f43f5e",
         "digits": [
           4,
-          7,
-          8
+          1,
+          1
         ],
         "pos_hits": [
           0,
-          1,
+          0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -16683,8 +16999,8 @@
         "color": "#eab308",
         "digits": [
           4,
-          6,
-          9
+          1,
+          1
         ],
         "pos_hits": [
           0,
@@ -16701,7 +17017,7 @@
         "digits": [
           4,
           1,
-          9
+          1
         ],
         "pos_hits": [
           0,
@@ -16731,9 +17047,9 @@
           2,
           5,
           1,
-          1,
-          0,
           2,
+          0,
+          1,
           0,
           0
         ],
@@ -16753,22 +17069,22 @@
         "votes": [
           1,
           5,
-          0,
+          1,
           2,
           1,
           0,
           1,
           1,
           1,
-          1
+          0
         ],
         "top_digits": [
           1
         ],
         "top_votes": 5,
         "zero_digits": [
-          2,
-          5
+          5,
+          9
         ]
       },
       {
@@ -16776,9 +17092,9 @@
         "label": "个位",
         "votes": [
           2,
-          2,
-          2,
           5,
+          2,
+          2,
           0,
           1,
           0,
@@ -16787,7 +17103,7 @@
           0
         ],
         "top_digits": [
-          3
+          1
         ],
         "top_votes": 5,
         "zero_digits": [
@@ -16940,26 +17256,9 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          7,
-          9,
-          3
-        ],
-        "pos_hits": [
-          0,
-          1,
-          0
-        ],
-        "hit_count": 1,
-        "prize": 0
-      },
-      {
-        "model": "lstm",
-        "label": "LSTM",
-        "color": "#6366f1",
-        "digits": [
           2,
-          8,
-          2
+          2,
+          1
         ],
         "pos_hits": [
           0,
@@ -16967,6 +17266,23 @@
           0
         ],
         "hit_count": 0,
+        "prize": 0
+      },
+      {
+        "model": "lstm",
+        "label": "LSTM",
+        "color": "#6366f1",
+        "digits": [
+          5,
+          8,
+          2
+        ],
+        "pos_hits": [
+          1,
+          0,
+          0
+        ],
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -16993,7 +17309,7 @@
         "digits": [
           3,
           1,
-          3
+          1
         ],
         "pos_hits": [
           0,
@@ -17010,7 +17326,7 @@
         "digits": [
           3,
           1,
-          3
+          1
         ],
         "pos_hits": [
           0,
@@ -17041,19 +17357,20 @@
           0,
           1,
           0,
-          1,
+          0,
+          2,
           5,
-          1,
           2
         ],
         "top_digits": [
-          7
+          8
         ],
         "top_votes": 5,
         "zero_digits": [
           0,
           3,
-          5
+          5,
+          6
         ]
       },
       {
@@ -17062,14 +17379,14 @@
         "votes": [
           0,
           0,
-          1,
+          0,
           1,
           1,
           0,
           3,
           1,
           6,
-          0
+          1
         ],
         "top_digits": [
           8
@@ -17078,8 +17395,8 @@
         "zero_digits": [
           0,
           1,
-          5,
-          9
+          2,
+          5
         ]
       },
       {
@@ -17089,22 +17406,23 @@
           1,
           1,
           6,
-          1,
-          1,
+          0,
+          0,
           0,
           2,
           1,
           0,
-          0
+          2
         ],
         "top_digits": [
           2
         ],
         "top_votes": 6,
         "zero_digits": [
+          3,
+          4,
           5,
-          8,
-          9
+          8
         ]
       }
     ],
@@ -17250,16 +17568,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          7,
-          2,
-          4
+          8,
+          9,
+          9
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -17284,9 +17602,9 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          6,
           8,
-          3
+          8,
+          9
         ],
         "pos_hits": [
           0,
@@ -17301,16 +17619,16 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          7,
+          8,
           8,
           2
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -17318,16 +17636,16 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          7,
+          8,
           8,
           2
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       }
     ]
@@ -17349,8 +17667,8 @@
           0,
           1,
           1,
-          2,
-          0,
+          1,
+          1,
           3,
           1,
           1,
@@ -17362,8 +17680,7 @@
         ],
         "top_votes": 3,
         "zero_digits": [
-          1,
-          5
+          1
         ]
       },
       {
@@ -17371,22 +17688,22 @@
         "label": "十位",
         "votes": [
           1,
-          0,
-          0,
-          1,
           1,
           0,
-          2,
-          2,
           1,
-          5
+          3,
+          0,
+          3,
+          1,
+          1,
+          2
         ],
         "top_digits": [
-          9
+          4,
+          6
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
-          1,
           2,
           5
         ]
@@ -17395,10 +17712,10 @@
         "pos": 2,
         "label": "个位",
         "votes": [
-          1,
+          0,
           5,
           2,
-          0,
+          1,
           1,
           1,
           0,
@@ -17411,7 +17728,7 @@
         ],
         "top_votes": 5,
         "zero_digits": [
-          3,
+          0,
           6,
           9
         ]
@@ -17559,16 +17876,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          0,
-          9,
-          0
+          5,
+          4,
+          3
         ],
         "pos_hits": [
           0,
           0,
-          1
+          0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -17576,7 +17893,7 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          4,
+          0,
           9,
           2
         ],
@@ -17594,7 +17911,7 @@
         "color": "#f43f5e",
         "digits": [
           4,
-          7,
+          1,
           8
         ],
         "pos_hits": [
@@ -17610,8 +17927,8 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          6,
-          9,
+          0,
+          4,
           1
         ],
         "pos_hits": [
@@ -17627,8 +17944,8 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          0,
-          9,
+          6,
+          6,
           1
         ],
         "pos_hits": [
@@ -17654,10 +17971,10 @@
         "pos": 0,
         "label": "百位",
         "votes": [
-          2,
+          3,
           2,
           5,
-          1,
+          0,
           0,
           1,
           0,
@@ -17670,6 +17987,7 @@
         ],
         "top_votes": 5,
         "zero_digits": [
+          3,
           4,
           6,
           9
@@ -17680,20 +17998,21 @@
         "label": "十位",
         "votes": [
           0,
-          3,
-          0,
-          1,
           2,
           0,
+          1,
+          4,
+          0,
           0,
           1,
-          5,
+          4,
           1
         ],
         "top_digits": [
+          4,
           8
         ],
-        "top_votes": 5,
+        "top_votes": 4,
         "zero_digits": [
           0,
           2,
@@ -17871,7 +18190,7 @@
         "color": "#14b8a6",
         "digits": [
           8,
-          1,
+          4,
           2
         ],
         "pos_hits": [
@@ -17904,7 +18223,7 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          3,
+          0,
           4,
           0
         ],
@@ -17939,7 +18258,7 @@
         "color": "#fbbf24",
         "digits": [
           2,
-          8,
+          4,
           4
         ],
         "pos_hits": [
@@ -17966,14 +18285,14 @@
         "label": "百位",
         "votes": [
           0,
-          1,
+          2,
           1,
           5,
           1,
           0,
           1,
           2,
-          2,
+          1,
           0
         ],
         "top_digits": [
@@ -17990,7 +18309,7 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          2,
+          1,
           0,
           1,
           2,
@@ -17999,7 +18318,7 @@
           0,
           2,
           5,
-          0
+          1
         ],
         "top_digits": [
           8
@@ -18008,8 +18327,7 @@
         "zero_digits": [
           1,
           5,
-          6,
-          9
+          6
         ]
       },
       {
@@ -18019,22 +18337,22 @@
           2,
           2,
           5,
-          0,
-          1,
-          0,
           1,
           1,
           0,
-          1
+          1,
+          1,
+          0,
+          0
         ],
         "top_digits": [
           2
         ],
         "top_votes": 5,
         "zero_digits": [
-          3,
           5,
-          8
+          8,
+          9
         ]
       }
     ],
@@ -18180,16 +18498,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          8,
+          1,
           3,
-          9
+          2
         ],
         "pos_hits": [
           0,
           0,
-          1
+          0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -18198,7 +18516,7 @@
         "color": "#6366f1",
         "digits": [
           7,
-          0,
+          9,
           2
         ],
         "pos_hits": [
@@ -18216,7 +18534,7 @@
         "digits": [
           7,
           3,
-          2
+          3
         ],
         "pos_hits": [
           0,
@@ -18277,22 +18595,24 @@
         "votes": [
           2,
           1,
-          1,
-          0,
-          1,
-          4,
-          0,
-          1,
           2,
-          1
+          0,
+          1,
+          3,
+          0,
+          1,
+          3,
+          0
         ],
         "top_digits": [
-          5
+          5,
+          8
         ],
-        "top_votes": 4,
+        "top_votes": 3,
         "zero_digits": [
           3,
-          6
+          6,
+          9
         ]
       },
       {
@@ -18300,24 +18620,24 @@
         "label": "十位",
         "votes": [
           2,
-          1,
+          0,
           3,
           1,
           0,
-          0,
-          1,
-          1,
           3,
+          1,
+          1,
+          1,
           1
         ],
         "top_digits": [
           2,
-          8
+          5
         ],
         "top_votes": 3,
         "zero_digits": [
-          4,
-          5
+          1,
+          4
         ]
       },
       {
@@ -18325,15 +18645,15 @@
         "label": "个位",
         "votes": [
           1,
-          1,
+          2,
           0,
           1,
           2,
-          1,
+          2,
           0,
           4,
-          1,
-          2
+          0,
+          1
         ],
         "top_digits": [
           7
@@ -18341,7 +18661,8 @@
         "top_votes": 4,
         "zero_digits": [
           2,
-          6
+          6,
+          8
         ]
       }
     ],
@@ -18489,7 +18810,7 @@
         "digits": [
           8,
           2,
-          9
+          5
         ],
         "pos_hits": [
           1,
@@ -18504,14 +18825,14 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          9,
-          1,
-          8
+          2,
+          5,
+          1
         ],
         "pos_hits": [
           0,
-          1,
-          0
+          0,
+          1
         ],
         "hit_count": 1,
         "prize": 0
@@ -18522,7 +18843,7 @@
         "color": "#f43f5e",
         "digits": [
           5,
-          8,
+          5,
           9
         ],
         "pos_hits": [
@@ -18538,16 +18859,16 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          5,
           8,
+          5,
           7
         ],
         "pos_hits": [
-          0,
+          1,
           0,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -18582,23 +18903,24 @@
         "pos": 0,
         "label": "百位",
         "votes": [
-          4,
+          5,
           2,
           2,
           0,
-          1,
-          1,
           0,
           1,
           0,
-          2
+          2,
+          0,
+          1
         ],
         "top_digits": [
           0
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           3,
+          4,
           6,
           8
         ]
@@ -18607,12 +18929,12 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          6,
+          5,
           1,
           1,
           1,
           1,
-          0,
+          1,
           0,
           2,
           1,
@@ -18621,9 +18943,8 @@
         "top_digits": [
           0
         ],
-        "top_votes": 6,
+        "top_votes": 5,
         "zero_digits": [
-          5,
           6,
           9
         ]
@@ -18637,10 +18958,10 @@
           1,
           1,
           0,
+          1,
           0,
           0,
-          0,
-          2,
+          1,
           2
         ],
         "top_digits": [
@@ -18649,7 +18970,6 @@
         "top_votes": 5,
         "zero_digits": [
           4,
-          5,
           6,
           7
         ]
@@ -18799,7 +19119,7 @@
         "digits": [
           9,
           1,
-          8
+          5
         ],
         "pos_hits": [
           0,
@@ -18814,16 +19134,16 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          4,
           0,
+          5,
           1
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -18831,7 +19151,7 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          9,
+          7,
           0,
           1
         ],
@@ -18892,24 +19212,23 @@
         "pos": 0,
         "label": "百位",
         "votes": [
+          1,
+          3,
+          1,
+          1,
+          0,
+          1,
           0,
           3,
           1,
-          2,
-          0,
-          1,
-          0,
-          2,
-          1,
-          3
+          2
         ],
         "top_digits": [
           1,
-          9
+          7
         ],
         "top_votes": 3,
         "zero_digits": [
-          0,
           4,
           6
         ]
@@ -18920,9 +19239,9 @@
         "votes": [
           0,
           0,
-          1,
           0,
-          1,
+          0,
+          2,
           2,
           2,
           5,
@@ -18936,6 +19255,7 @@
         "zero_digits": [
           0,
           1,
+          2,
           3
         ]
       },
@@ -18943,21 +19263,21 @@
         "pos": 2,
         "label": "个位",
         "votes": [
-          2,
-          2,
-          0,
+          5,
           1,
-          4,
           0,
           1,
           1,
+          0,
           1,
+          1,
+          2,
           1
         ],
         "top_digits": [
-          4
+          0
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           2,
           5
@@ -19108,7 +19428,7 @@
         "digits": [
           1,
           9,
-          4
+          8
         ],
         "pos_hits": [
           0,
@@ -19124,7 +19444,7 @@
         "color": "#6366f1",
         "digits": [
           3,
-          2,
+          4,
           1
         ],
         "pos_hits": [
@@ -19140,9 +19460,9 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          3,
+          0,
           4,
-          1
+          0
         ],
         "pos_hits": [
           0,
@@ -19157,9 +19477,9 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          9,
           7,
-          4
+          7,
+          0
         ],
         "pos_hits": [
           0,
@@ -19176,7 +19496,7 @@
         "digits": [
           1,
           7,
-          4
+          0
         ],
         "pos_hits": [
           0,
@@ -19229,9 +19549,9 @@
           1,
           0,
           2,
-          0,
           1,
-          6,
+          1,
+          5,
           2,
           0,
           1
@@ -19239,11 +19559,10 @@
         "top_digits": [
           6
         ],
-        "top_votes": 6,
+        "top_votes": 5,
         "zero_digits": [
           0,
           2,
-          4,
           8
         ]
       },
@@ -19252,21 +19571,20 @@
         "label": "个位",
         "votes": [
           0,
-          1,
+          5,
           2,
           2,
-          4,
+          2,
           0,
           0,
           0,
-          4,
+          2,
           0
         ],
         "top_digits": [
-          4,
-          8
+          1
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           0,
           5,
@@ -19436,8 +19754,8 @@
         "color": "#6366f1",
         "digits": [
           0,
-          6,
-          4
+          4,
+          1
         ],
         "pos_hits": [
           1,
@@ -19454,7 +19772,7 @@
         "digits": [
           4,
           1,
-          8
+          1
         ],
         "pos_hits": [
           0,
@@ -19471,7 +19789,7 @@
         "digits": [
           0,
           6,
-          4
+          1
         ],
         "pos_hits": [
           1,
@@ -19488,7 +19806,7 @@
         "digits": [
           0,
           6,
-          8
+          1
         ],
         "pos_hits": [
           1,
@@ -19514,24 +19832,23 @@
         "label": "百位",
         "votes": [
           1,
-          0,
-          5,
           1,
-          2,
+          1,
+          1,
+          3,
           0,
           1,
-          2,
-          0,
+          3,
+          1,
           1
         ],
         "top_digits": [
-          2
+          4,
+          7
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
-          1,
-          5,
-          8
+          5
         ]
       },
       {
@@ -19541,8 +19858,8 @@
           1,
           0,
           2,
-          5,
-          2,
+          6,
+          1,
           1,
           1,
           1,
@@ -19552,7 +19869,7 @@
         "top_digits": [
           3
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
           1,
           8,
@@ -19565,20 +19882,19 @@
         "votes": [
           1,
           1,
-          2,
-          3,
-          3,
           1,
+          2,
+          2,
+          4,
           0,
           0,
           2,
           0
         ],
         "top_digits": [
-          3,
-          4
+          5
         ],
-        "top_votes": 3,
+        "top_votes": 4,
         "zero_digits": [
           6,
           7,
@@ -19728,16 +20044,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          2,
+          1,
           5,
           2
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -19745,16 +20061,16 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          2,
+          8,
           3,
-          2
+          4
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -19763,8 +20079,8 @@
         "color": "#f43f5e",
         "digits": [
           7,
-          4,
-          4
+          3,
+          5
         ],
         "pos_hits": [
           0,
@@ -19779,16 +20095,16 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          2,
+          7,
           3,
-          4
+          5
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -19796,16 +20112,16 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          2,
+          4,
           3,
-          3
+          5
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       }
     ]
@@ -19824,22 +20140,21 @@
         "label": "百位",
         "votes": [
           1,
-          0,
-          3,
+          1,
           2,
           1,
+          1,
           0,
           0,
           1,
-          5,
+          6,
           0
         ],
         "top_digits": [
           8
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
-          1,
           5,
           6,
           9
@@ -19849,25 +20164,24 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          2,
+          1,
           1,
           0,
-          0,
+          1,
           1,
           3,
+          3,
+          1,
           2,
-          1,
-          3,
           0
         ],
         "top_digits": [
           5,
-          8
+          6
         ],
         "top_votes": 3,
         "zero_digits": [
           2,
-          3,
           9
         ]
       },
@@ -19875,23 +20189,24 @@
         "pos": 2,
         "label": "个位",
         "votes": [
-          3,
-          1,
-          1,
-          1,
-          1,
+          5,
+          2,
           1,
           1,
           1,
           0,
-          3
+          0,
+          1,
+          0,
+          2
         ],
         "top_digits": [
-          0,
-          9
+          0
         ],
-        "top_votes": 3,
+        "top_votes": 5,
         "zero_digits": [
+          5,
+          6,
           8
         ]
       }
@@ -20038,7 +20353,7 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          2,
+          8,
           5,
           9
         ],
@@ -20056,15 +20371,15 @@
         "color": "#6366f1",
         "digits": [
           3,
-          0,
-          5
+          3,
+          1
         ],
         "pos_hits": [
           0,
           0,
-          1
+          0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -20072,9 +20387,9 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          3,
+          1,
           0,
-          6
+          0
         ],
         "pos_hits": [
           0,
@@ -20090,8 +20405,8 @@
         "color": "#eab308",
         "digits": [
           8,
-          8,
-          9
+          6,
+          0
         ],
         "pos_hits": [
           0,
@@ -20134,21 +20449,20 @@
         "label": "百位",
         "votes": [
           2,
-          3,
+          5,
+          1,
+          0,
+          1,
+          0,
+          1,
           2,
-          0,
-          1,
-          0,
-          1,
-          3,
           0,
           1
         ],
         "top_digits": [
-          1,
-          7
+          1
         ],
-        "top_votes": 3,
+        "top_votes": 5,
         "zero_digits": [
           3,
           5,
@@ -20161,13 +20475,13 @@
         "votes": [
           0,
           2,
-          1,
+          2,
           0,
           5,
           1,
           1,
           1,
-          1,
+          0,
           1
         ],
         "top_digits": [
@@ -20176,7 +20490,8 @@
         "top_votes": 5,
         "zero_digits": [
           0,
-          3
+          3,
+          8
         ]
       },
       {
@@ -20184,20 +20499,20 @@
         "label": "个位",
         "votes": [
           1,
-          5,
+          6,
           1,
           0,
           0,
           2,
           1,
           0,
-          2,
+          1,
           1
         ],
         "top_digits": [
           1
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
           3,
           4,
@@ -20347,16 +20662,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          2,
+          1,
           9,
           8
         ],
         "pos_hits": [
-          0,
+          1,
           0,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -20382,8 +20697,8 @@
         "color": "#f43f5e",
         "digits": [
           7,
-          8,
-          8
+          2,
+          1
         ],
         "pos_hits": [
           0,
@@ -20415,16 +20730,16 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          7,
+          1,
           4,
           1
         ],
         "pos_hits": [
-          0,
+          1,
           0,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       }
     ]
@@ -20442,24 +20757,23 @@
         "pos": 0,
         "label": "百位",
         "votes": [
-          0,
+          1,
           4,
           1,
           1,
           0,
-          3,
-          0,
           4,
+          0,
+          2,
           0,
           0
         ],
         "top_digits": [
           1,
-          7
+          5
         ],
         "top_votes": 4,
         "zero_digits": [
-          0,
           4,
           6,
           8,
@@ -20471,25 +20785,23 @@
         "label": "十位",
         "votes": [
           0,
-          4,
+          5,
           1,
-          4,
+          2,
           0,
-          0,
+          1,
           0,
           1,
           1,
           2
         ],
         "top_digits": [
-          1,
-          3
+          1
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           0,
           4,
-          5,
           6
         ]
       },
@@ -20499,8 +20811,8 @@
         "votes": [
           0,
           5,
-          1,
           0,
+          1,
           2,
           0,
           2,
@@ -20514,7 +20826,7 @@
         "top_votes": 5,
         "zero_digits": [
           0,
-          3,
+          2,
           5,
           7
         ]
@@ -20663,8 +20975,8 @@
         "color": "#14b8a6",
         "digits": [
           1,
-          3,
-          2
+          5,
+          3
         ],
         "pos_hits": [
           0,
@@ -20696,7 +21008,7 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          7,
+          0,
           3,
           4
         ],
@@ -20730,16 +21042,16 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          7,
-          3,
+          5,
+          1,
           1
         ],
         "pos_hits": [
           0,
-          0,
+          1,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       }
     ]
@@ -20759,10 +21071,10 @@
         "votes": [
           4,
           4,
-          2,
-          0,
           1,
           0,
+          1,
+          1,
           0,
           2,
           0,
@@ -20775,7 +21087,6 @@
         "top_votes": 4,
         "zero_digits": [
           3,
-          5,
           6,
           8,
           9
@@ -20995,7 +21306,7 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          2,
+          5,
           7,
           2
         ],
@@ -21075,8 +21386,8 @@
         "votes": [
           1,
           0,
-          2,
-          1,
+          3,
+          0,
           5,
           1,
           1,
@@ -21090,6 +21401,7 @@
         "top_votes": 5,
         "zero_digits": [
           1,
+          3,
           9
         ]
       },
@@ -21098,24 +21410,23 @@
         "label": "十位",
         "votes": [
           0,
+          1,
           0,
           1,
           1,
-          1,
-          3,
-          0,
           5,
+          1,
+          2,
           1,
           1
         ],
         "top_digits": [
-          7
+          5
         ],
         "top_votes": 5,
         "zero_digits": [
           0,
-          1,
-          6
+          2
         ]
       },
       {
@@ -21123,8 +21434,8 @@
         "label": "个位",
         "votes": [
           2,
-          4,
-          2,
+          5,
+          1,
           1,
           0,
           1,
@@ -21136,7 +21447,7 @@
         "top_digits": [
           1
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           4,
           7
@@ -21285,7 +21596,7 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          3,
+          2,
           8,
           3
         ],
@@ -21303,8 +21614,8 @@
         "color": "#6366f1",
         "digits": [
           0,
-          2,
-          2
+          6,
+          1
         ],
         "pos_hits": [
           0,
@@ -21320,15 +21631,15 @@
         "color": "#f43f5e",
         "digits": [
           7,
-          7,
+          1,
           8
         ],
         "pos_hits": [
           0,
-          1,
+          0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -21337,15 +21648,15 @@
         "color": "#eab308",
         "digits": [
           4,
-          7,
+          5,
           1
         ],
         "pos_hits": [
           0,
-          1,
+          0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -21354,15 +21665,15 @@
         "color": "#fbbf24",
         "digits": [
           4,
-          7,
+          5,
           1
         ],
         "pos_hits": [
           0,
-          1,
+          0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       }
     ]
@@ -21382,23 +21693,25 @@
         "votes": [
           0,
           1,
-          2,
+          4,
           1,
           1,
-          5,
+          4,
           2,
           0,
           0,
-          1
+          0
         ],
         "top_digits": [
+          2,
           5
         ],
-        "top_votes": 5,
+        "top_votes": 4,
         "zero_digits": [
           0,
           7,
-          8
+          8,
+          9
         ]
       },
       {
@@ -21407,11 +21720,11 @@
         "votes": [
           0,
           5,
-          2,
-          2,
-          0,
+          1,
           2,
           0,
+          2,
+          1,
           1,
           1,
           0
@@ -21423,7 +21736,6 @@
         "zero_digits": [
           0,
           4,
-          6,
           9
         ]
       },
@@ -21612,7 +21924,7 @@
         "color": "#6366f1",
         "digits": [
           5,
-          2,
+          6,
           9
         ],
         "pos_hits": [
@@ -21628,16 +21940,16 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          9,
+          2,
           1,
           0
         ],
         "pos_hits": [
-          0,
+          1,
           0,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -21662,16 +21974,16 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          5,
+          2,
           1,
           3
         ],
         "pos_hits": [
-          0,
+          1,
           0,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       }
     ]
@@ -21739,25 +22051,24 @@
         "label": "个位",
         "votes": [
           0,
-          3,
-          3,
           2,
+          3,
+          3,
           1,
           1,
           1,
           0,
-          2,
-          0
+          1,
+          1
         ],
         "top_digits": [
-          1,
-          2
+          2,
+          3
         ],
         "top_votes": 3,
         "zero_digits": [
           0,
-          7,
-          9
+          7
         ]
       }
     ],
@@ -21922,7 +22233,7 @@
         "digits": [
           5,
           3,
-          8
+          9
         ],
         "pos_hits": [
           0,
@@ -21956,7 +22267,7 @@
         "digits": [
           5,
           3,
-          1
+          3
         ],
         "pos_hits": [
           0,
@@ -22003,11 +22314,11 @@
           2,
           5,
           1,
-          2,
+          1,
           0,
           1,
           0,
-          1
+          2
         ],
         "top_digits": [
           3
@@ -22024,8 +22335,8 @@
         "label": "十位",
         "votes": [
           0,
-          2,
           5,
+          2,
           1,
           1,
           0,
@@ -22035,7 +22346,7 @@
           3
         ],
         "top_digits": [
-          2
+          1
         ],
         "top_votes": 5,
         "zero_digits": [
@@ -22049,22 +22360,21 @@
         "pos": 2,
         "label": "个位",
         "votes": [
-          2,
-          2,
+          1,
+          5,
           1,
           0,
           0,
           2,
           0,
-          3,
-          3,
+          2,
+          2,
           0
         ],
         "top_digits": [
-          7,
-          8
+          1
         ],
-        "top_votes": 3,
+        "top_votes": 5,
         "zero_digits": [
           3,
           4,
@@ -22215,16 +22525,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          5,
-          2,
+          9,
+          1,
           8
         ],
         "pos_hits": [
-          0,
+          1,
           0,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -22234,7 +22544,7 @@
         "digits": [
           3,
           1,
-          0
+          1
         ],
         "pos_hits": [
           0,
@@ -22267,8 +22577,8 @@
         "color": "#eab308",
         "digits": [
           3,
-          2,
-          8
+          1,
+          1
         ],
         "pos_hits": [
           0,
@@ -22284,8 +22594,8 @@
         "color": "#fbbf24",
         "digits": [
           3,
-          2,
-          7
+          1,
+          1
         ],
         "pos_hits": [
           0,
@@ -22311,21 +22621,20 @@
         "label": "百位",
         "votes": [
           1,
-          1,
-          4,
+          2,
+          5,
           1,
           2,
-          4,
+          2,
           0,
           0,
           0,
           0
         ],
         "top_digits": [
-          2,
-          5
+          2
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           6,
           7,
@@ -22338,14 +22647,14 @@
         "label": "十位",
         "votes": [
           0,
+          1,
           0,
-          0,
-          2,
+          1,
           6,
-          1,
+          2,
           0,
           1,
-          1,
+          0,
           2
         ],
         "top_digits": [
@@ -22354,9 +22663,9 @@
         "top_votes": 6,
         "zero_digits": [
           0,
-          1,
           2,
-          6
+          6,
+          8
         ]
       },
       {
@@ -22528,8 +22837,8 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
+          1,
           5,
-          8,
           8
         ],
         "pos_hits": [
@@ -22546,7 +22855,7 @@
         "color": "#6366f1",
         "digits": [
           5,
-          3,
+          4,
           8
         ],
         "pos_hits": [
@@ -22563,7 +22872,7 @@
         "color": "#f43f5e",
         "digits": [
           2,
-          4,
+          1,
           8
         ],
         "pos_hits": [
@@ -22579,7 +22888,7 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          5,
+          2,
           4,
           8
         ],
@@ -22623,26 +22932,26 @@
         "pos": 0,
         "label": "百位",
         "votes": [
-          1,
+          4,
           0,
-          3,
+          2,
           1,
-          1,
+          2,
           2,
           0,
           0,
-          3,
+          0,
           2
         ],
         "top_digits": [
-          2,
-          8
+          0
         ],
-        "top_votes": 3,
+        "top_votes": 4,
         "zero_digits": [
           1,
           6,
-          7
+          7,
+          8
         ]
       },
       {
@@ -22650,13 +22959,13 @@
         "label": "十位",
         "votes": [
           1,
-          1,
+          2,
           1,
           5,
           0,
           0,
           1,
-          2,
+          1,
           0,
           2
         ],
@@ -22676,22 +22985,22 @@
         "votes": [
           1,
           0,
-          5,
-          0,
+          2,
+          3,
           2,
           1,
           0,
           0,
-          2,
-          2
+          3,
+          1
         ],
         "top_digits": [
-          2
+          3,
+          8
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           1,
-          3,
           6,
           7
         ]
@@ -22839,13 +23148,13 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          8,
-          7,
-          9
+          4,
+          1,
+          3
         ],
         "pos_hits": [
-          0,
           1,
+          0,
           0
         ],
         "hit_count": 1,
@@ -22856,7 +23165,7 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          8,
+          0,
           3,
           8
         ],
@@ -22875,7 +23184,7 @@
         "digits": [
           5,
           3,
-          2
+          3
         ],
         "pos_hits": [
           0,
@@ -22890,9 +23199,9 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          2,
+          0,
           3,
-          2
+          3
         ],
         "pos_hits": [
           0,
@@ -22907,9 +23216,9 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          8,
+          0,
           3,
-          2
+          8
         ],
         "pos_hits": [
           0,
@@ -22934,21 +23243,22 @@
         "pos": 0,
         "label": "百位",
         "votes": [
-          1,
           2,
-          4,
+          3,
+          3,
           0,
           0,
           1,
           1,
-          2,
+          1,
           1,
           1
         ],
         "top_digits": [
+          1,
           2
         ],
-        "top_votes": 4,
+        "top_votes": 3,
         "zero_digits": [
           3,
           4
@@ -22987,12 +23297,12 @@
           5,
           0,
           2,
-          1,
           0,
           0,
+          0,
           1,
           1,
-          2,
+          3,
           1
         ],
         "top_digits": [
@@ -23001,6 +23311,7 @@
         "top_votes": 5,
         "zero_digits": [
           1,
+          3,
           4,
           5
         ]
@@ -23150,14 +23461,14 @@
         "digits": [
           5,
           1,
-          3
+          8
         ],
         "pos_hits": [
           1,
           0,
-          1
+          0
         ],
-        "hit_count": 2,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -23165,7 +23476,7 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          7,
+          0,
           8,
           8
         ],
@@ -23199,7 +23510,7 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          2,
+          1,
           1,
           0
         ],
@@ -23300,18 +23611,18 @@
           2,
           0,
           0,
-          3,
+          2,
           1,
           1,
           0,
           1,
           0,
-          5
+          6
         ],
         "top_digits": [
           9
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
           1,
           2,
@@ -23464,7 +23775,7 @@
         "digits": [
           6,
           8,
-          3
+          9
         ],
         "pos_hits": [
           0,
@@ -23557,25 +23868,25 @@
         "pos": 0,
         "label": "百位",
         "votes": [
-          5,
+          3,
           1,
           0,
           0,
           2,
-          0,
           1,
-          2,
+          1,
+          3,
           1,
           1
         ],
         "top_digits": [
-          0
+          0,
+          7
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           2,
-          3,
-          5
+          3
         ]
       },
       {
@@ -23583,20 +23894,20 @@
         "label": "十位",
         "votes": [
           1,
-          1,
+          2,
           0,
           1,
           1,
           1,
           0,
           2,
-          6,
+          5,
           0
         ],
         "top_digits": [
           8
         ],
-        "top_votes": 6,
+        "top_votes": 5,
         "zero_digits": [
           2,
           6,
@@ -23607,7 +23918,7 @@
         "pos": 2,
         "label": "个位",
         "votes": [
-          0,
+          1,
           0,
           0,
           0,
@@ -23615,7 +23926,7 @@
           1,
           0,
           3,
-          3,
+          2,
           6
         ],
         "top_digits": [
@@ -23623,7 +23934,6 @@
         ],
         "top_votes": 6,
         "zero_digits": [
-          0,
           1,
           2,
           3,
@@ -23774,7 +24084,7 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          0,
+          5,
           8,
           9
         ],
@@ -23793,7 +24103,7 @@
         "digits": [
           7,
           8,
-          8
+          0
         ],
         "pos_hits": [
           0,
@@ -23809,7 +24119,7 @@
         "color": "#f43f5e",
         "digits": [
           4,
-          8,
+          1,
           8
         ],
         "pos_hits": [
@@ -23825,7 +24135,7 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          0,
+          7,
           8,
           9
         ],
@@ -23899,20 +24209,21 @@
           0,
           0,
           0,
-          1,
+          0,
           2,
-          5,
+          6,
           1
         ],
         "top_digits": [
           8
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
           2,
           3,
           4,
-          5
+          5,
+          6
         ]
       },
       {
@@ -23927,8 +24238,8 @@
           0,
           0,
           0,
-          1,
-          2
+          2,
+          1
         ],
         "top_digits": [
           2
@@ -24086,7 +24397,7 @@
         "digits": [
           8,
           8,
-          9
+          8
         ],
         "pos_hits": [
           0,
@@ -24119,7 +24430,7 @@
         "color": "#f43f5e",
         "digits": [
           2,
-          6,
+          8,
           2
         ],
         "pos_hits": [
@@ -24181,13 +24492,13 @@
         "votes": [
           0,
           1,
+          0,
+          0,
+          3,
+          2,
+          0,
           1,
-          0,
-          3,
-          3,
-          0,
-          0,
-          0,
+          1,
           5
         ],
         "top_digits": [
@@ -24196,10 +24507,9 @@
         "top_votes": 5,
         "zero_digits": [
           0,
+          2,
           3,
-          6,
-          7,
-          8
+          6
         ]
       },
       {
@@ -24209,18 +24519,18 @@
           0,
           2,
           0,
-          6,
+          5,
           1,
           1,
           0,
           1,
-          1,
+          2,
           1
         ],
         "top_digits": [
           3
         ],
-        "top_votes": 6,
+        "top_votes": 5,
         "zero_digits": [
           0,
           2,
@@ -24396,8 +24706,8 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          2,
-          3,
+          8,
+          8,
           9
         ],
         "pos_hits": [
@@ -24413,7 +24723,7 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          1,
+          7,
           3,
           9
         ],
@@ -24430,7 +24740,7 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          5,
+          1,
           3,
           4
         ],
@@ -24494,18 +24804,18 @@
           1,
           0,
           1,
-          4,
+          1,
           2,
-          2,
+          5,
           0,
           0,
           1,
           2
         ],
         "top_digits": [
-          3
+          5
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           1,
           6,
@@ -24545,19 +24855,20 @@
           0,
           1,
           1,
-          1,
           0,
           0,
           0,
-          7,
+          0,
+          8,
           0
         ],
         "top_digits": [
           8
         ],
-        "top_votes": 7,
+        "top_votes": 8,
         "zero_digits": [
           1,
+          4,
           5,
           6,
           7,
@@ -24724,9 +25035,9 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          3,
+          5,
           9,
-          4
+          8
         ],
         "pos_hits": [
           0,
@@ -24758,7 +25069,7 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          3,
+          5,
           1,
           8
         ],
@@ -24775,7 +25086,7 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          3,
+          5,
           1,
           8
         ],
@@ -24803,15 +25114,15 @@
         "label": "百位",
         "votes": [
           1,
-          2,
-          2,
-          0,
-          0,
           1,
+          1,
+          0,
+          0,
+          2,
           5,
           1,
           1,
-          0
+          1
         ],
         "top_digits": [
           6
@@ -24819,8 +25130,7 @@
         "top_votes": 5,
         "zero_digits": [
           3,
-          4,
-          9
+          4
         ]
       },
       {
@@ -24829,23 +25139,23 @@
         "votes": [
           1,
           0,
-          6,
+          4,
           1,
           0,
           1,
           1,
-          3,
-          0,
+          4,
+          1,
           0
         ],
         "top_digits": [
-          2
+          2,
+          7
         ],
-        "top_votes": 6,
+        "top_votes": 4,
         "zero_digits": [
           1,
           4,
-          8,
           9
         ]
       },
@@ -25019,8 +25329,8 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          2,
-          2,
+          9,
+          8,
           9
         ],
         "pos_hits": [
@@ -25036,7 +25346,7 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          1,
+          5,
           7,
           9
         ],
@@ -25071,7 +25381,7 @@
         "color": "#eab308",
         "digits": [
           6,
-          2,
+          7,
           9
         ],
         "pos_hits": [
@@ -25145,9 +25455,9 @@
           2,
           0,
           1,
+          1,
           0,
-          0,
-          2,
+          1,
           2,
           5
         ],
@@ -25158,7 +25468,6 @@
         "zero_digits": [
           0,
           3,
-          5,
           6
         ]
       },
@@ -25169,9 +25478,9 @@
           1,
           0,
           2,
+          0,
           1,
-          1,
-          1,
+          2,
           0,
           0,
           5,
@@ -25183,6 +25492,7 @@
         "top_votes": 5,
         "zero_digits": [
           1,
+          3,
           6,
           7
         ]
@@ -25332,7 +25642,7 @@
         "digits": [
           9,
           8,
-          3
+          5
         ],
         "pos_hits": [
           0,
@@ -25348,7 +25658,7 @@
         "color": "#6366f1",
         "digits": [
           9,
-          7,
+          5,
           8
         ],
         "pos_hits": [
@@ -25456,11 +25766,11 @@
           6,
           1,
           1,
-          1,
+          2,
           0,
           0,
           1,
-          1,
+          0,
           1
         ],
         "top_digits": [
@@ -25469,7 +25779,8 @@
         "top_votes": 6,
         "zero_digits": [
           5,
-          6
+          6,
+          8
         ]
       },
       {
@@ -25642,15 +25953,15 @@
         "color": "#14b8a6",
         "digits": [
           4,
-          8,
+          4,
           8
         ],
         "pos_hits": [
           0,
-          0,
+          1,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -25767,21 +26078,20 @@
           0,
           1,
           0,
+          1,
+          4,
           2,
-          0,
           2,
           2,
-          5,
           0
         ],
         "top_digits": [
-          8
+          5
         ],
-        "top_votes": 5,
+        "top_votes": 4,
         "zero_digits": [
           1,
           3,
-          5,
           9
         ]
       },
@@ -25792,10 +26102,10 @@
           1,
           1,
           3,
-          0,
+          1,
           1,
           3,
-          2,
+          1,
           0,
           1,
           1
@@ -25806,7 +26116,6 @@
         ],
         "top_votes": 3,
         "zero_digits": [
-          3,
           7
         ]
       }
@@ -25971,7 +26280,7 @@
         "color": "#6366f1",
         "digits": [
           4,
-          8,
+          5,
           4
         ],
         "pos_hits": [
@@ -25988,8 +26297,8 @@
         "color": "#f43f5e",
         "digits": [
           4,
-          4,
-          6
+          5,
+          3
         ],
         "pos_hits": [
           0,
@@ -26005,7 +26314,7 @@
         "color": "#eab308",
         "digits": [
           4,
-          8,
+          5,
           5
         ],
         "pos_hits": [
@@ -26022,7 +26331,7 @@
         "color": "#fbbf24",
         "digits": [
           4,
-          8,
+          5,
           2
         ],
         "pos_hits": [
@@ -26050,8 +26359,8 @@
         "votes": [
           1,
           0,
-          2,
-          0,
+          1,
+          1,
           7,
           1,
           0,
@@ -26065,7 +26374,6 @@
         "top_votes": 7,
         "zero_digits": [
           1,
-          3,
           6,
           8
         ]
@@ -26075,23 +26383,22 @@
         "label": "十位",
         "votes": [
           1,
+          1,
+          1,
+          1,
           0,
           1,
-          3,
+          4,
           1,
-          1,
-          3,
-          1,
-          1,
+          2,
           1
         ],
         "top_digits": [
-          3,
           6
         ],
-        "top_votes": 3,
+        "top_votes": 4,
         "zero_digits": [
-          1
+          4
         ]
       },
       {
@@ -26099,14 +26406,14 @@
         "label": "个位",
         "votes": [
           2,
-          1,
+          0,
           5,
           0,
           1,
           0,
           1,
           1,
-          1,
+          2,
           1
         ],
         "top_digits": [
@@ -26114,6 +26421,7 @@
         ],
         "top_votes": 5,
         "zero_digits": [
+          1,
           3,
           5
         ]
@@ -26261,16 +26569,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          2,
-          4,
+          3,
+          8,
           0
         ],
         "pos_hits": [
-          0,
+          1,
           0,
           1
         ],
-        "hit_count": 1,
+        "hit_count": 2,
         "prize": 0
       },
       {
@@ -26296,8 +26604,8 @@
         "color": "#f43f5e",
         "digits": [
           7,
-          3,
-          1
+          1,
+          8
         ],
         "pos_hits": [
           0,
@@ -26313,7 +26621,7 @@
         "color": "#eab308",
         "digits": [
           4,
-          3,
+          6,
           2
         ],
         "pos_hits": [
@@ -26357,10 +26665,10 @@
         "label": "百位",
         "votes": [
           1,
-          0,
-          3,
           1,
-          3,
+          1,
+          1,
+          4,
           1,
           1,
           1,
@@ -26368,27 +26676,24 @@
           1
         ],
         "top_digits": [
-          2,
           4
         ],
-        "top_votes": 3,
-        "zero_digits": [
-          1
-        ]
+        "top_votes": 4,
+        "zero_digits": []
       },
       {
         "pos": 1,
         "label": "十位",
         "votes": [
+          1,
+          0,
+          1,
+          0,
           2,
           0,
-          1,
-          0,
-          1,
-          1,
           2,
           5,
-          1,
+          2,
           0
         ],
         "top_digits": [
@@ -26398,6 +26703,7 @@
         "zero_digits": [
           1,
           3,
+          5,
           9
         ]
       },
@@ -26408,12 +26714,12 @@
           1,
           1,
           1,
-          0,
+          1,
           1,
           4,
           1,
           0,
-          2,
+          1,
           2
         ],
         "top_digits": [
@@ -26421,7 +26727,6 @@
         ],
         "top_votes": 4,
         "zero_digits": [
-          3,
           7
         ]
       }
@@ -26569,8 +26874,8 @@
         "color": "#14b8a6",
         "digits": [
           8,
-          0,
-          8
+          4,
+          3
         ],
         "pos_hits": [
           0,
@@ -26602,16 +26907,16 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          2,
-          5,
+          1,
+          8,
           6
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           1
         ],
-        "hit_count": 2,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -26636,16 +26941,16 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          2,
+          4,
           7,
           5
         ],
         "pos_hits": [
-          1,
+          0,
           0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       }
     ]
@@ -26666,13 +26971,13 @@
           1,
           0,
           1,
-          2,
+          1,
           0,
           0,
           2,
           5,
           1,
-          1
+          2
         ],
         "top_digits": [
           7
@@ -26688,10 +26993,10 @@
         "pos": 1,
         "label": "十位",
         "votes": [
-          2,
+          1,
           0,
           2,
-          5,
+          6,
           0,
           1,
           0,
@@ -26702,7 +27007,7 @@
         "top_digits": [
           3
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
           1,
           4,
@@ -26715,17 +27020,17 @@
         "votes": [
           1,
           1,
-          5,
+          3,
           0,
           0,
-          2,
+          1,
           0,
           1,
           1,
-          2
+          5
         ],
         "top_digits": [
-          2
+          9
         ],
         "top_votes": 5,
         "zero_digits": [
@@ -26877,7 +27182,7 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          8,
+          9,
           3,
           8
         ],
@@ -26895,7 +27200,7 @@
         "color": "#6366f1",
         "digits": [
           3,
-          0,
+          3,
           5
         ],
         "pos_hits": [
@@ -26911,9 +27216,9 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
+          8,
           3,
-          3,
-          5
+          9
         ],
         "pos_hits": [
           0,
@@ -26930,7 +27235,7 @@
         "digits": [
           7,
           3,
-          2
+          9
         ],
         "pos_hits": [
           0,
@@ -26947,7 +27252,7 @@
         "digits": [
           7,
           3,
-          2
+          9
         ],
         "pos_hits": [
           0,
@@ -27000,8 +27305,8 @@
         "label": "十位",
         "votes": [
           1,
-          1,
-          1,
+          2,
+          0,
           5,
           1,
           0,
@@ -27015,6 +27320,7 @@
         ],
         "top_votes": 5,
         "zero_digits": [
+          2,
           5,
           6,
           9
@@ -27032,13 +27338,14 @@
           2,
           1,
           1,
-          5,
-          1
+          3,
+          3
         ],
         "top_digits": [
-          8
+          8,
+          9
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           1,
           2,
@@ -27206,7 +27513,7 @@
         "color": "#6366f1",
         "digits": [
           9,
-          2,
+          1,
           5
         ],
         "pos_hits": [
@@ -27224,7 +27531,7 @@
         "digits": [
           4,
           7,
-          8
+          9
         ],
         "pos_hits": [
           0,
@@ -27258,7 +27565,7 @@
         "digits": [
           0,
           3,
-          8
+          9
         ],
         "pos_hits": [
           0,
@@ -27285,13 +27592,13 @@
         "votes": [
           2,
           5,
-          2,
+          3,
           1,
           0,
           0,
           0,
           1,
-          1,
+          0,
           1
         ],
         "top_digits": [
@@ -27301,7 +27608,8 @@
         "zero_digits": [
           4,
           5,
-          6
+          6,
+          8
         ]
       },
       {
@@ -27496,7 +27804,7 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          8,
+          2,
           3,
           8
         ],
@@ -27599,18 +27907,19 @@
           2,
           2,
           0,
-          1,
-          5
+          0,
+          6
         ],
         "top_digits": [
           9
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
           0,
           3,
           4,
-          7
+          7,
+          8
         ]
       },
       {
@@ -27618,11 +27927,11 @@
         "label": "十位",
         "votes": [
           2,
-          5,
-          2,
-          0,
-          2,
+          6,
           1,
+          0,
+          1,
+          2,
           0,
           1,
           0,
@@ -27631,7 +27940,7 @@
         "top_digits": [
           1
         ],
-        "top_votes": 5,
+        "top_votes": 6,
         "zero_digits": [
           3,
           6,
@@ -27807,8 +28116,8 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          8,
-          4,
+          9,
+          5,
           8
         ],
         "pos_hits": [
@@ -27825,7 +28134,7 @@
         "color": "#6366f1",
         "digits": [
           9,
-          2,
+          1,
           8
         ],
         "pos_hits": [
@@ -27906,21 +28215,22 @@
           1,
           2,
           0,
-          1,
+          2,
           0,
           0,
-          5,
-          1,
-          2
+          2,
+          0,
+          5
         ],
         "top_digits": [
-          7
+          9
         ],
         "top_votes": 5,
         "zero_digits": [
           3,
           5,
-          6
+          6,
+          8
         ]
       },
       {
@@ -28117,7 +28427,7 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          8,
+          9,
           1,
           5
         ],
@@ -28151,7 +28461,7 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          7,
+          4,
           2,
           9
         ],
@@ -28168,7 +28478,7 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          7,
+          9,
           7,
           5
         ],
@@ -28185,7 +28495,7 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          7,
+          9,
           7,
           5
         ],
@@ -28218,15 +28528,16 @@
           0,
           1,
           0,
-          5,
-          1,
+          3,
           2,
+          3,
           1
         ],
         "top_digits": [
-          6
+          6,
+          8
         ],
-        "top_votes": 5,
+        "top_votes": 3,
         "zero_digits": [
           1,
           3,
@@ -28262,20 +28573,19 @@
         "votes": [
           1,
           0,
-          3,
-          3,
           1,
-          0,
           2,
           1,
           0,
-          2
+          1,
+          2,
+          0,
+          5
         ],
         "top_digits": [
-          2,
-          3
+          9
         ],
-        "top_votes": 3,
+        "top_votes": 5,
         "zero_digits": [
           1,
           5,
@@ -28425,9 +28735,9 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          6,
+          7,
           5,
-          6
+          7
         ],
         "pos_hits": [
           0,
@@ -28461,7 +28771,7 @@
         "digits": [
           2,
           8,
-          2
+          9
         ],
         "pos_hits": [
           0,
@@ -28476,9 +28786,9 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          6,
+          8,
           5,
-          2
+          9
         ],
         "pos_hits": [
           0,
@@ -28495,7 +28805,7 @@
         "digits": [
           6,
           5,
-          3
+          9
         ],
         "pos_hits": [
           0,
@@ -28520,7 +28830,7 @@
         "pos": 0,
         "label": "百位",
         "votes": [
-          1,
+          2,
           0,
           1,
           1,
@@ -28529,12 +28839,12 @@
           0,
           1,
           1,
-          6
+          5
         ],
         "top_digits": [
           9
         ],
-        "top_votes": 6,
+        "top_votes": 5,
         "zero_digits": [
           1,
           6
@@ -28545,20 +28855,20 @@
         "label": "十位",
         "votes": [
           0,
-          2,
+          5,
           0,
           0,
+          1,
           2,
-          4,
           1,
           2,
           0,
           2
         ],
         "top_digits": [
-          5
+          1
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           0,
           2,
@@ -28734,16 +29044,16 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          9,
-          4,
+          2,
+          1,
           1
         ],
         "pos_hits": [
           0,
-          1,
+          0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
@@ -28768,7 +29078,7 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          2,
+          0,
           4,
           1
         ],
@@ -28786,7 +29096,7 @@
         "color": "#eab308",
         "digits": [
           9,
-          5,
+          1,
           9
         ],
         "pos_hits": [
@@ -28803,7 +29113,7 @@
         "color": "#fbbf24",
         "digits": [
           9,
-          5,
+          1,
           9
         ],
         "pos_hits": [
@@ -28831,13 +29141,13 @@
         "votes": [
           4,
           0,
-          2,
+          1,
           1,
           0,
           0,
           2,
           1,
-          1,
+          2,
           2
         ],
         "top_digits": [
@@ -28855,25 +29165,25 @@
         "label": "十位",
         "votes": [
           1,
-          4,
+          6,
           0,
           0,
           0,
-          1,
           0,
-          4,
-          1,
+          0,
+          2,
+          2,
           2
         ],
         "top_digits": [
-          1,
-          7
+          1
         ],
-        "top_votes": 4,
+        "top_votes": 6,
         "zero_digits": [
           2,
           3,
           4,
+          5,
           6
         ]
       },
@@ -28882,20 +29192,21 @@
         "label": "个位",
         "votes": [
           1,
-          2,
+          1,
           0,
           1,
           0,
-          5,
+          4,
           0,
           2,
           0,
-          2
+          4
         ],
         "top_digits": [
-          5
+          5,
+          9
         ],
-        "top_votes": 5,
+        "top_votes": 4,
         "zero_digits": [
           2,
           4,
@@ -29047,15 +29358,15 @@
         "color": "#14b8a6",
         "digits": [
           8,
-          5,
-          1
+          8,
+          9
         ],
         "pos_hits": [
           0,
           0,
-          0
+          1
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -29080,22 +29391,39 @@
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
-          2,
-          7,
+          8,
+          1,
           3
         ],
         "pos_hits": [
           0,
-          1,
+          0,
           0
         ],
-        "hit_count": 1,
+        "hit_count": 0,
         "prize": 0
       },
       {
         "model": "ensemble",
         "label": "集成投票",
         "color": "#eab308",
+        "digits": [
+          0,
+          1,
+          9
+        ],
+        "pos_hits": [
+          0,
+          0,
+          1
+        ],
+        "hit_count": 1,
+        "prize": 0
+      },
+      {
+        "model": "hedge",
+        "label": "动态加权",
+        "color": "#fbbf24",
         "digits": [
           0,
           1,
@@ -29107,23 +29435,6 @@
           0
         ],
         "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "hedge",
-        "label": "动态加权",
-        "color": "#fbbf24",
-        "digits": [
-          0,
-          7,
-          5
-        ],
-        "pos_hits": [
-          0,
-          1,
-          0
-        ],
-        "hit_count": 1,
         "prize": 0
       }
     ]
@@ -29142,22 +29453,22 @@
         "label": "百位",
         "votes": [
           1,
-          0,
-          6,
+          1,
+          4,
           0,
           2,
           0,
           0,
           1,
           0,
-          3
+          4
         ],
         "top_digits": [
-          2
+          2,
+          9
         ],
-        "top_votes": 6,
+        "top_votes": 4,
         "zero_digits": [
-          1,
           3,
           5,
           6,
@@ -29170,18 +29481,18 @@
         "votes": [
           1,
           3,
-          3,
+          2,
           1,
           1,
           0,
-          2,
+          3,
           1,
           0,
           1
         ],
         "top_digits": [
           1,
-          2
+          6
         ],
         "top_votes": 3,
         "zero_digits": [
@@ -29194,22 +29505,22 @@
         "label": "个位",
         "votes": [
           1,
+          0,
+          0,
+          2,
           1,
           0,
-          3,
-          1,
-          0,
-          3,
+          5,
           1,
           1,
           2
         ],
         "top_digits": [
-          3,
           6
         ],
-        "top_votes": 3,
+        "top_votes": 5,
         "zero_digits": [
+          1,
           2,
           5
         ]
@@ -29359,7 +29670,7 @@
         "digits": [
           9,
           2,
-          1
+          6
         ],
         "pos_hits": [
           0,
@@ -29374,16 +29685,16 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          2,
+          1,
           6,
           9
         ],
         "pos_hits": [
-          0,
+          1,
           0,
           0
         ],
-        "hit_count": 0,
+        "hit_count": 1,
         "prize": 0
       },
       {
@@ -29408,7 +29719,7 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          2,
+          9,
           1,
           6
         ],
@@ -29426,8 +29737,8 @@
         "color": "#fbbf24",
         "digits": [
           2,
-          2,
-          3
+          6,
+          6
         ],
         "pos_hits": [
           0,
@@ -29458,20 +29769,19 @@
           1,
           1,
           1,
-          6,
+          3,
           0,
-          0,
-          3
+          1,
+          5
         ],
         "top_digits": [
-          6
+          9
         ],
-        "top_votes": 6,
+        "top_votes": 5,
         "zero_digits": [
           1,
           2,
-          7,
-          8
+          7
         ]
       },
       {
@@ -29479,18 +29789,18 @@
         "label": "十位",
         "votes": [
           0,
-          1,
           2,
+          2,
+          0,
+          2,
+          1,
           0,
           5,
-          2,
-          0,
-          2,
           1,
           0
         ],
         "top_digits": [
-          4
+          7
         ],
         "top_votes": 5,
         "zero_digits": [
@@ -29504,15 +29814,15 @@
         "pos": 2,
         "label": "个位",
         "votes": [
-          1,
           2,
           2,
+          2,
           0,
           1,
           0,
           1,
           0,
-          1,
+          0,
           5
         ],
         "top_digits": [
@@ -29522,7 +29832,8 @@
         "zero_digits": [
           3,
           5,
-          7
+          7,
+          8
         ]
       }
     ],
@@ -29668,8 +29979,8 @@
         "label": "XGBoost",
         "color": "#14b8a6",
         "digits": [
-          6,
-          5,
+          8,
+          7,
           9
         ],
         "pos_hits": [
@@ -29703,8 +30014,8 @@
         "color": "#f43f5e",
         "digits": [
           4,
-          4,
-          8
+          1,
+          0
         ],
         "pos_hits": [
           1,
@@ -29719,8 +30030,8 @@
         "label": "集成投票",
         "color": "#eab308",
         "digits": [
-          6,
-          4,
+          9,
+          7,
           9
         ],
         "pos_hits": [
@@ -29736,8 +30047,8 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          6,
-          4,
+          9,
+          7,
           9
         ],
         "pos_hits": [
@@ -29764,9 +30075,9 @@
         "label": "百位",
         "votes": [
           0,
-          0,
+          1,
           5,
-          3,
+          2,
           2,
           0,
           1,
@@ -29780,7 +30091,6 @@
         "top_votes": 5,
         "zero_digits": [
           0,
-          1,
           5,
           8
         ]
@@ -29791,20 +30101,19 @@
         "votes": [
           0,
           2,
-          3,
+          2,
           0,
           1,
           1,
           1,
-          3,
-          2,
+          1,
+          5,
           0
         ],
         "top_digits": [
-          2,
-          7
+          8
         ],
-        "top_votes": 3,
+        "top_votes": 5,
         "zero_digits": [
           0,
           3,
@@ -29816,25 +30125,25 @@
         "label": "个位",
         "votes": [
           0,
-          0,
+          1,
           3,
           0,
           1,
-          3,
           1,
           2,
-          1,
-          2
+          2,
+          0,
+          3
         ],
         "top_digits": [
           2,
-          5
+          9
         ],
         "top_votes": 3,
         "zero_digits": [
           0,
-          1,
-          3
+          3,
+          8
         ]
       }
     ],
@@ -29982,7 +30291,7 @@
         "digits": [
           2,
           1,
-          7
+          6
         ],
         "pos_hits": [
           0,
@@ -29997,9 +30306,9 @@
         "label": "LSTM",
         "color": "#6366f1",
         "digits": [
-          3,
+          1,
           5,
-          8
+          1
         ],
         "pos_hits": [
           0,
@@ -30015,8 +30324,8 @@
         "color": "#f43f5e",
         "digits": [
           3,
-          7,
-          5
+          8,
+          7
         ],
         "pos_hits": [
           0,
@@ -30032,7 +30341,7 @@
         "color": "#eab308",
         "digits": [
           2,
-          7,
+          8,
           2
         ],
         "pos_hits": [
@@ -30049,8 +30358,8 @@
         "color": "#fbbf24",
         "digits": [
           2,
-          2,
-          5
+          8,
+          9
         ],
         "pos_hits": [
           0,
@@ -30103,10 +30412,10 @@
         "label": "十位",
         "votes": [
           0,
-          1,
+          2,
           0,
           0,
-          3,
+          2,
           0,
           1,
           7,
@@ -30311,7 +30620,7 @@
         "color": "#6366f1",
         "digits": [
           3,
-          4,
+          1,
           1
         ],
         "pos_hits": [
@@ -30392,18 +30701,17 @@
           1,
           1,
           0,
-          4,
+          5,
           0,
           1,
           1,
           1,
-          4
+          3
         ],
         "top_digits": [
-          4,
-          9
+          4
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           0,
           3,
@@ -30418,12 +30726,12 @@
           5,
           2,
           0,
-          2,
+          1,
           1,
           1,
           1,
           0,
-          0
+          1
         ],
         "top_digits": [
           1
@@ -30431,8 +30739,7 @@
         "top_votes": 5,
         "zero_digits": [
           3,
-          8,
-          9
+          8
         ]
       },
       {
@@ -30440,20 +30747,20 @@
         "label": "个位",
         "votes": [
           0,
-          2,
+          5,
           0,
           0,
           2,
           1,
           1,
-          4,
           2,
+          1,
           1
         ],
         "top_digits": [
-          7
+          1
         ],
-        "top_votes": 4,
+        "top_votes": 5,
         "zero_digits": [
           0,
           2,
@@ -30621,7 +30928,7 @@
         "color": "#6366f1",
         "digits": [
           4,
-          4,
+          9,
           1
         ],
         "pos_hits": [
@@ -30639,7 +30946,7 @@
         "digits": [
           4,
           1,
-          8
+          1
         ],
         "pos_hits": [
           0,
@@ -30656,7 +30963,7 @@
         "digits": [
           4,
           1,
-          7
+          1
         ],
         "pos_hits": [
           0,
@@ -30671,9 +30978,9 @@
         "label": "动态加权",
         "color": "#fbbf24",
         "digits": [
-          9,
+          4,
           1,
-          7
+          1
         ],
         "pos_hits": [
           0,
@@ -30725,11 +31032,11 @@
         "label": "十位",
         "votes": [
           0,
-          0,
+          1,
           0,
           2,
-          8,
-          1,
+          6,
+          2,
           1,
           1,
           0,
@@ -30738,10 +31045,9 @@
         "top_digits": [
           4
         ],
-        "top_votes": 8,
+        "top_votes": 6,
         "zero_digits": [
           0,
-          1,
           2,
           8,
           9
@@ -30751,25 +31057,25 @@
         "pos": 2,
         "label": "个位",
         "votes": [
+          3,
+          1,
           2,
+          1,
+          1,
+          1,
           0,
-          4,
-          1,
-          2,
-          1,
+          3,
           0,
-          2,
-          1,
-          0
+          1
         ],
         "top_digits": [
-          2
+          0,
+          7
         ],
-        "top_votes": 4,
+        "top_votes": 3,
         "zero_digits": [
-          1,
           6,
-          9
+          8
         ]
       }
     ],
@@ -30916,6 +31222,23 @@
         "color": "#14b8a6",
         "digits": [
           2,
+          5,
+          9
+        ],
+        "pos_hits": [
+          0,
+          0,
+          0
+        ],
+        "hit_count": 0,
+        "prize": 0
+      },
+      {
+        "model": "lstm",
+        "label": "LSTM",
+        "color": "#6366f1",
+        "digits": [
+          4,
           4,
           3
         ],
@@ -30928,340 +31251,14 @@
         "prize": 0
       },
       {
-        "model": "lstm",
-        "label": "LSTM",
-        "color": "#6366f1",
-        "digits": [
-          4,
-          4,
-          4
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
         "model": "transformer",
         "label": "Transformer",
         "color": "#f43f5e",
         "digits": [
           4,
-          4,
-          8
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "ensemble",
-        "label": "集成投票",
-        "color": "#eab308",
-        "digits": [
-          4,
-          4,
-          2
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "hedge",
-        "label": "动态加权",
-        "color": "#fbbf24",
-        "digits": [
-          4,
-          4,
-          2
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      }
-    ]
-  },
-  {
-    "issue": "26252",
-    "date": "2026-09-19",
-    "real": [
-      1,
-      9,
-      0
-    ],
-    "votes": [
-      {
-        "pos": 0,
-        "label": "百位",
-        "votes": [
           1,
-          0,
-          1,
-          1,
-          5,
-          0,
-          0,
-          2,
-          2,
           1
         ],
-        "top_digits": [
-          4
-        ],
-        "top_votes": 5,
-        "zero_digits": [
-          1,
-          5,
-          6
-        ]
-      },
-      {
-        "pos": 1,
-        "label": "十位",
-        "votes": [
-          2,
-          1,
-          1,
-          0,
-          1,
-          1,
-          1,
-          5,
-          1,
-          0
-        ],
-        "top_digits": [
-          7
-        ],
-        "top_votes": 5,
-        "zero_digits": [
-          3,
-          9
-        ]
-      },
-      {
-        "pos": 2,
-        "label": "个位",
-        "votes": [
-          0,
-          0,
-          1,
-          6,
-          1,
-          0,
-          2,
-          0,
-          1,
-          2
-        ],
-        "top_digits": [
-          3
-        ],
-        "top_votes": 6,
-        "zero_digits": [
-          0,
-          1,
-          5,
-          7
-        ]
-      }
-    ],
-    "models": [
-      {
-        "model": "random",
-        "label": "随机基线",
-        "color": "#64748b",
-        "digits": [
-          7,
-          5,
-          4
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "frequency",
-        "label": "频率统计",
-        "color": "#3b82f6",
-        "digits": [
-          2,
-          0,
-          3
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "bayesian",
-        "label": "贝叶斯",
-        "color": "#06b6d4",
-        "digits": [
-          8,
-          8,
-          9
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "markov",
-        "label": "马尔可夫链",
-        "color": "#a855f7",
-        "digits": [
-          3,
-          4,
-          2
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "gap",
-        "label": "遗漏回归",
-        "color": "#84cc16",
-        "digits": [
-          7,
-          6,
-          3
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "markov2",
-        "label": "二阶转移",
-        "color": "#ec4899",
-        "digits": [
-          0,
-          1,
-          6
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "logreg",
-        "label": "逻辑加权",
-        "color": "#f97316",
-        "digits": [
-          4,
-          2,
-          3
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "genetic",
-        "label": "遗传算法",
-        "color": "#10b981",
-        "digits": [
-          9,
-          7,
-          6
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "xgboost",
-        "label": "XGBoost",
-        "color": "#14b8a6",
-        "digits": [
-          8,
-          0,
-          3
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "lstm",
-        "label": "LSTM",
-        "color": "#6366f1",
-        "digits": [
-          4,
-          7,
-          9
-        ],
-        "pos_hits": [
-          0,
-          0,
-          0
-        ],
-        "hit_count": 0,
-        "prize": 0
-      },
-      {
-        "model": "transformer",
-        "label": "Transformer",
-        "color": "#f43f5e",
-        "digits": [
-          4,
-          7,
-          8
-        ],
         "pos_hits": [
           0,
           0,
@@ -31276,8 +31273,8 @@
         "color": "#eab308",
         "digits": [
           4,
-          7,
-          3
+          4,
+          7
         ],
         "pos_hits": [
           0,
@@ -31293,8 +31290,8 @@
         "color": "#fbbf24",
         "digits": [
           4,
-          7,
-          3
+          4,
+          0
         ],
         "pos_hits": [
           0,
